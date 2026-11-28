@@ -1,0 +1,28 @@
+{
+  "fps": 24,
+  "segments": [
+    {
+      "shot": 1,
+      "raw_frames": 192,
+      "context_head_frames": 0,
+      "new_frames": 192,
+      "new_seconds": 8.0
+    },
+    {
+      "shot": 2,
+      "raw_frames": 209,
+      "context_head_frames": 5,
+      "new_frames": 204,
+      "new_seconds": 8.5
+    },
+    {
+      "shot": 3,
+      "raw_frames": 209,
+      "context_head_frames": 5,
+      "new_frames": 204,
+      "new_seconds": 8.5
+    }
+  ],
+  "total_new_frames": 600,
+  "total_new_seconds": 25
+}

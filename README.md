@@ -4,6 +4,8 @@ Reusable ComfyUI workflows from Tao of AI videos.
 
 ## H3 video generation
 
+- [pi-h3 + Director Node + Motion Context](Pi-H3-Director-Motion-Context/): two core Ref2AV workflows, 2/4-step variants, five independent input assets and the tested three-segment example from the pi-h3 video.
+
 - [3D guide video + Motion Context](H3-3D-Guide-Motion-Context/): first-clip and continuation workflows, UI/API JSON, setup notes and the connections demonstrated in the video.
 
 - [Runnable short-airship example](H3-3D-Guide-Motion-Context/examples/airship-guide/): bundled input media, tested prompt without specific camera directions, UI/API workflow and actual result.

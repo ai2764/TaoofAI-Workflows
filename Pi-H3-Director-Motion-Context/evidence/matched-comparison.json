@@ -1,0 +1,32 @@
+{
+  "frozen": true,
+  "checks": [
+    {
+      "shot": 1,
+      "prompt_sha256": "3e78107a6c8cfcb4375eee2562f810c9da4d86502e1c90abe1ba86b976696435",
+      "same_five_refs": true,
+      "same_seed": true,
+      "same_context": true,
+      "two_job": "pi2-shot-1",
+      "four_job": "pi4-shot-1"
+    },
+    {
+      "shot": 2,
+      "prompt_sha256": "78931e650727dca2ce7e1b803d950238d5885c95c58ffcd490d1d4c3f1753aaa",
+      "same_five_refs": true,
+      "same_seed": true,
+      "same_context": true,
+      "two_job": "pi2-shot-2-ctx5",
+      "four_job": "pi4-shot-2"
+    },
+    {
+      "shot": 3,
+      "prompt_sha256": "52199f591afcca801a7368aa4bafdc40ccbdf83d8914cb205b90164936339f63",
+      "same_five_refs": true,
+      "same_seed": true,
+      "same_context": true,
+      "two_job": "pi2-shot-3-static-can",
+      "four_job": "pi4-shot-3-static-can"
+    }
+  ]
+}

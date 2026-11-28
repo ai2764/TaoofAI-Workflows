@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "title": "The Thirsty Tulip",
+  "brief": "Mia finds a thirsty red tulip,waters it,and watches it recover.Three consecutive shots share native Motion Context.",
+  "assets": [
+    {
+      "id": "mia-body",
+      "name": "Mia | greenhouse wardrobe",
+      "image": "pi_greenhouse_mia-body.png",
+      "description": "Three full-body views of one adult Mia, long wavy brown hair,gold dangling earrings,olive cotton jacket with rolled sleeves,ivory T-shirt,charcoal trousers,white sneakers."
+    },
+    {
+      "id": "mia-face",
+      "name": "Mia | face identity",
+      "image": "pi_greenhouse_mia-face.png",
+      "description": "Front,three-quarter and right-facing profile of the same Mia;oval face,brown almond eyes,long wavy dark brown hair,gold dangling earrings,olive jacket and ivory neckline."
+    },
+    {
+      "id": "greenhouse",
+      "name": "Greenhouse | empty location",
+      "image": "pi_greenhouse_greenhouse.png",
+      "description": "Empty greenhouse,dark green glazing,ferns behind a broad empty wooden bench,warm morning light from screen-right."
+    },
+    {
+      "id": "watering-can",
+      "name": "Brass watering can | prop",
+      "image": "pi_greenhouse_watering-can.png",
+      "description": "One small brushed brass can,curved top carry handle,long narrow plain spout pointing left,no shower rose."
+    },
+    {
+      "id": "potted-tulip",
+      "name": "Thirsty red tulip | prop",
+      "image": "pi_greenhouse_potted-tulip.png",
+      "description": "One matte teal rounded ceramic pot,dark soil,one bent green stem,two limp green leaves,one closed red bud drooping toward left."
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot-1",
+      "title": "Notice and lift",
+      "brief": "Mia notices a thirsty drooping red tulip and lifts the brass watering can toward its pot.",
+      "duration_s": 8,
+      "width": 1248,
+      "height": 704,
+      "refs": [
+        {
+          "asset_id": "mia-body",
+          "role": "reference",
+          "notes": "Body,hair and complete wardrobe only;one woman,not three;ignore studio background."
+        },
+        {
+          "asset_id": "mia-face",
+          "role": "reference",
+          "notes": "Face identity,hair and earrings only;portraits are three views of one woman."
+        },
+        {
+          "asset_id": "greenhouse",
+          "role": "reference",
+          "notes": "Set geometry,bench,materials and daylight only;populate with the independent actor and props."
+        },
+        {
+          "asset_id": "watering-can",
+          "role": "reference",
+          "notes": "One handled prop design,not an extra set or a frozen pose."
+        },
+        {
+          "asset_id": "potted-tulip",
+          "role": "reference",
+          "notes": "Pot and botanical identity;drooping reference is the initial story state,not an unchangeable pose."
+        }
+      ],
+      "continuity": {
+        "mode": "off",
+        "previous_shot_id": null,
+        "context_frames": 0,
+        "audio_context_frames": 0
+      },
+      "prompt_sections": {
+        "subject_definitions": "Mia is one adult woman with an oval face,brown almond eyes,long wavy dark brown hair and gold dangling earrings,wearing a rolled-sleeve olive cotton jacket over an ivory T-shirt,charcoal trousers and white sneakers. <Picture 1> defines her body and complete wardrobe;its three views depict ONE woman. <Picture 2> defines the same face,hair and earrings. <Picture 3> defines the empty glass greenhouse,dark green metal glazing,ferns behind the single wooden potting bench,and warm morning light from screen-right. <Picture 4> defines ONE small brass watering can with top carry handle and long narrow open spout. <Picture 5> defines ONE matte teal pot with dark soil,one green tulip stem,two leaves,and one red bud. The botanical identity and pot remain the same while the flower recovers;its drooping reference pose is the INITIAL story state only.",
+        "summary": "Mia notices a thirsty drooping red tulip on a greenhouse bench and lifts a small brass watering can toward it. The flower stays drooping;no water is poured yet.",
+        "retention_analysis": "One Mia,one stationary teal flower pot,one brass watering can,the same bench and the same right-side morning light throughout. Keep the complete outfit and face from <Picture 1> and <Picture 2>,location from <Picture 3>,can design from <Picture 4>,pot and tulip identity from <Picture 5>. The studio backgrounds do not appear. Keep hands,spout,pot rim and Mia's face readable together in the same locked medium-wide viewpoint. Never reset positions to a reference pose,duplicate a prop,add another flower,cut to an insert,zoom or change lens. Recovery occurs only AFTER water reaches the soil. Inherited motion and actual object positions take priority over a newly imagined pose.",
+        "detailed_description": "0.0-2.5 seconds: A locked eye-level medium-wide view of the greenhouse from <Picture 3>,framing Mia's head,hands,and the complete potted flower together. Mia from <Picture 1> and <Picture 2> stands behind the bench slightly screen-right. The teal pot from <Picture 5> rests centre-frame;the red bud droops left on a bent stem. The brass can from <Picture 4> rests on the bench to the right of the pot,its spout directed left. Mia looks from the bowed bud to the can with a small concerned brow. 2.5-6.0 seconds: She grasps the can's top handle with one hand and supports its body with the other,then lifts it smoothly to just above the pot rim. Her torso stays behind the bench and the pot never moves. 6.0-8.0 seconds: She positions the spout tip a short distance above the exposed soil inside the pot,keeping the can level. End with her supporting the lifted can,ready to tip it. No water yet,the red bud remains bowed. The filming viewpoint stays completely still.",
+        "overall_soundscape": "Continuous quiet greenhouse air and faint distant garden birds;soft fabric movement,one gentle can lift,visible water trickling into soil when pouring,and one soft brass-on-wood set-down. No dialogue,narrator,music or unrelated mechanical sounds.",
+        "non_diegetic_music": "N/A"
+      },
+      "prompt_origin": "manual",
+      "prompt_editor_dirty": false,
+      "prompt_basis": {
+        "title": "Notice and lift",
+        "brief": "Mia notices a thirsty drooping red tulip and lifts the brass watering can toward its pot.",
+        "duration_s": 8.0,
+        "width": 1248,
+        "height": 704,
+        "references": [
+          {
+            "picture_index": 1,
+            "asset_id": "mia-body",
+            "name": "Mia | greenhouse wardrobe",
+            "image": "pi_greenhouse_mia-body.png",
+            "description": "Three full-body views of one adult Mia, long wavy brown hair,gold dangling earrings,olive cotton jacket with rolled sleeves,ivory T-shirt,charcoal trousers,white sneakers.",
+            "role": "reference",
+            "binding_notes": "Body,hair and complete wardrobe only;one woman,not three;ignore studio background."
+          },
+          {
+            "picture_index": 2,
+            "asset_id": "mia-face",
+            "name": "Mia | face identity",
+            "image": "pi_greenhouse_mia-face.png",
+            "description": "Front,three-quarter and right-facing profile of the same Mia;oval face,brown almond eyes,long wavy dark brown hair,gold dangling earrings,olive jacket and ivory neckline.",
+            "role": "reference",
+            "binding_notes": "Face identity,hair and earrings only;portraits are three views of one woman."
+          },
+          {
+            "picture_index": 3,
+            "asset_id": "greenhouse",
+            "name": "Greenhouse | empty location",
+            "image": "pi_greenhouse_greenhouse.png",
+            "description": "Empty greenhouse,dark green glazing,ferns behind a broad empty wooden bench,warm morning light from screen-right.",
+            "role": "reference",
+            "binding_notes": "Set geometry,bench,materials and daylight only;populate with the independent actor and props."
+          },
+          {
+            "picture_index": 4,
+            "asset_id": "watering-can",
+            "name": "Brass watering can | prop",
+            "image": "pi_greenhouse_watering-can.png",
+            "description": "One small brushed brass can,curved top carry handle,long narrow plain spout pointing left,no shower rose.",
+            "role": "reference",
+            "binding_notes": "One handled prop design,not an extra set or a frozen pose."
+          },
+          {
+            "picture_index": 5,
+            "asset_id": "potted-tulip",
+            "name": "Thirsty red tulip | prop",
+            "image": "pi_greenhouse_potted-tulip.png",
+            "description": "One matte teal rounded ceramic pot,dark soil,one bent green stem,two limp green leaves,one closed red bud drooping toward left.",
+            "role": "reference",
+            "binding_notes": "Pot and botanical identity;drooping reference is the initial story state,not an unchangeable pose."
+          }
+        ],
+        "continuity": {
+          "mode": "off",
+          "previous_shot_id": null,
+          "context_frames": 0,
+          "audio_context_frames": 0
+        }
+      }
+    },
+    {
+      "id": "shot-2",
+      "title": "Water and put down",
+      "brief": "Mia waters the soil,stops the stream,and returns the can beside the pot.",
+      "duration_s": 8.5,
+      "width": 1248,
+      "height": 704,
+      "refs": [
+        {
+          "asset_id": "mia-body",
+          "role": "reference",
+          "notes": "Body,hair and complete wardrobe only;one woman,not three;ignore studio background."
+        },
+        {
+          "asset_id": "mia-face",
+          "role": "reference",
+          "notes": "Face identity,hair and earrings only;portraits are three views of one woman."
+        },
+        {
+          "asset_id": "greenhouse",
+          "role": "reference",
+          "notes": "Set geometry,bench,materials and daylight only;populate with the independent actor and props."
+        },
+        {
+          "asset_id": "watering-can",
+          "role": "reference",
+          "notes": "One handled prop design,not an extra set or a frozen pose."
+        },
+        {
+          "asset_id": "potted-tulip",
+          "role": "reference",
+          "notes": "Pot and botanical identity;drooping reference is the initial story state,not an unchangeable pose."
+        }
+      ],
+      "continuity": {
+        "mode": "motion_context",
+        "previous_shot_id": "shot-1",
+        "context_frames": 5,
+        "audio_context_frames": 18
+      },
+      "prompt_sections": {
+        "subject_definitions": "Mia is one adult woman with an oval face,brown almond eyes,long wavy dark brown hair and gold dangling earrings,wearing a rolled-sleeve olive cotton jacket over an ivory T-shirt,charcoal trousers and white sneakers. <Picture 1> defines her body and complete wardrobe;its three views depict ONE woman. <Picture 2> defines the same face,hair and earrings. <Picture 3> defines the empty glass greenhouse,dark green metal glazing,ferns behind the single wooden potting bench,and warm morning light from screen-right. <Picture 4> defines ONE small brass watering can with top carry handle and long narrow open spout. <Picture 5> defines ONE matte teal pot with dark soil,one green tulip stem,two leaves,and one red bud. The botanical identity and pot remain the same while the flower recovers;its drooping reference pose is the INITIAL story state only.",
+        "summary": "Continue the exact same take. Mia pours a thin stream directly into the tulip pot's soil,then stops and returns the same can to the bench. The flower has not recovered yet.",
+        "retention_analysis": "One Mia,one stationary teal flower pot,one brass watering can,the same bench and the same right-side morning light throughout. Keep the complete outfit and face from <Picture 1> and <Picture 2>,location from <Picture 3>,can design from <Picture 4>,pot and tulip identity from <Picture 5>. The studio backgrounds do not appear. Preserve the inherited projection exactly:the pot rim,flower,can body and greenhouse glazing retain their apparent sizes and screen positions throughout the continuation. The picture framing is defined by the incoming actual motion context,not by the catalog views. Never reset positions to a reference pose,duplicate a prop,add another flower,cut to an insert,zoom or change lens. Recovery occurs only AFTER water reaches the soil. Inherited motion and actual object positions take priority over a newly imagined pose.",
+        "detailed_description": "One unbroken continuation of the current watering action,with the same optical viewpoint as the actual incoming frames. The flower pot rim,can handle,greenhouse glazing and table edge keep their inherited projected size and perspective;only the physical hands and can move. <Picture 1> and <Picture 2> define the same Mia and olive work clothes,<Picture 3> the same greenhouse,<Picture 4> the same supported brass can,and <Picture 5> the same thirsty red tulip. 0.0-4.0 seconds: Mia continues holding the can by its actual existing grips,maintaining a thin stream from the narrow spout directly into the exposed soil. Maintain the ongoing tilt naturally;do not lift or begin the action again. 4.0-7.0 seconds: Rotate the can upright to stop the water,then lower it smoothly onto the bench beside the pot,on its existing screen-right side. 7.0-8.7083 seconds: Release the handle and rest empty hands near the table,watching the still-bowed single red bud. The soil is now dark and wet. Keep the inherited composition unchanged from start to finish,with no lens change or camera movement. No early recovery of the flower.",
+        "overall_soundscape": "Continuous quiet greenhouse air and faint distant garden birds;soft fabric movement,one gentle can lift,visible water trickling into soil when pouring,and one soft brass-on-wood set-down. No dialogue,narrator,music or unrelated mechanical sounds.",
+        "non_diegetic_music": "N/A"
+      },
+      "prompt_origin": "manual",
+      "prompt_editor_dirty": false,
+      "prompt_basis": {
+        "title": "Water and put down",
+        "brief": "Mia waters the soil,stops the stream,and returns the can beside the pot.",
+        "duration_s": 8.5,
+        "width": 1248,
+        "height": 704,
+        "references": [
+          {
+            "picture_index": 1,
+            "asset_id": "mia-body",
+            "name": "Mia | greenhouse wardrobe",
+            "image": "pi_greenhouse_mia-body.png",
+            "description": "Three full-body views of one adult Mia, long wavy brown hair,gold dangling earrings,olive cotton jacket with rolled sleeves,ivory T-shirt,charcoal trousers,white sneakers.",
+            "role": "reference",
+            "binding_notes": "Body,hair and complete wardrobe only;one woman,not three;ignore studio background."
+          },
+          {
+            "picture_index": 2,
+            "asset_id": "mia-face",
+            "name": "Mia | face identity",
+            "image": "pi_greenhouse_mia-face.png",
+            "description": "Front,three-quarter and right-facing profile of the same Mia;oval face,brown almond eyes,long wavy dark brown hair,gold dangling earrings,olive jacket and ivory neckline.",
+            "role": "reference",
+            "binding_notes": "Face identity,hair and earrings only;portraits are three views of one woman."
+          },
+          {
+            "picture_index": 3,
+            "asset_id": "greenhouse",
+            "name": "Greenhouse | empty location",
+            "image": "pi_greenhouse_greenhouse.png",
+            "description": "Empty greenhouse,dark green glazing,ferns behind a broad empty wooden bench,warm morning light from screen-right.",
+            "role": "reference",
+            "binding_notes": "Set geometry,bench,materials and daylight only;populate with the independent actor and props."
+          },
+          {
+            "picture_index": 4,
+            "asset_id": "watering-can",
+            "name": "Brass watering can | prop",
+            "image": "pi_greenhouse_watering-can.png",
+            "description": "One small brushed brass can,curved top carry handle,long narrow plain spout pointing left,no shower rose.",
+            "role": "reference",
+            "binding_notes": "One handled prop design,not an extra set or a frozen pose."
+          },
+          {
+            "picture_index": 5,
+            "asset_id": "potted-tulip",
+            "name": "Thirsty red tulip | prop",
+            "image": "pi_greenhouse_potted-tulip.png",
+            "description": "One matte teal rounded ceramic pot,dark soil,one bent green stem,two limp green leaves,one closed red bud drooping toward left.",
+            "role": "reference",
+            "binding_notes": "Pot and botanical identity;drooping reference is the initial story state,not an unchangeable pose."
+          }
+        ],
+        "continuity": {
+          "mode": "motion_context",
+          "previous_shot_id": "shot-1",
+          "context_frames": 5,
+          "audio_context_frames": 18
+        }
+      }
+    },
+    {
+      "id": "shot-3",
+      "title": "Recover and react",
+      "brief": "After watering,the same tulip straightens and opens;Mia leans beside it and smiles.",
+      "duration_s": 8.5,
+      "width": 1248,
+      "height": 704,
+      "refs": [
+        {
+          "asset_id": "mia-body",
+          "role": "reference",
+          "notes": "Body,hair and complete wardrobe only;one woman,not three;ignore studio background."
+        },
+        {
+          "asset_id": "mia-face",
+          "role": "reference",
+          "notes": "Face identity,hair and earrings only;portraits are three views of one woman."
+        },
+        {
+          "asset_id": "greenhouse",
+          "role": "reference",
+          "notes": "Set geometry,bench,materials and daylight only;populate with the independent actor and props."
+        },
+        {
+          "asset_id": "watering-can",
+          "role": "reference",
+          "notes": "One handled prop design,not an extra set or a frozen pose."
+        },
+        {
+          "asset_id": "potted-tulip",
+          "role": "reference",
+          "notes": "Pot and botanical identity;drooping reference is the initial story state,not an unchangeable pose."
+        }
+      ],
+      "continuity": {
+        "mode": "motion_context",
+        "previous_shot_id": "shot-2",
+        "context_frames": 5,
+        "audio_context_frames": 18
+      },
+      "prompt_sections": {
+        "subject_definitions": "Mia is one adult woman with an oval face,brown almond eyes,long wavy dark brown hair and gold dangling earrings,wearing a rolled-sleeve olive cotton jacket over an ivory T-shirt,charcoal trousers and white sneakers. <Picture 1> defines her body and complete wardrobe;its three views depict ONE woman. <Picture 2> defines the same face,hair and earrings. <Picture 3> defines the empty glass greenhouse,dark green metal glazing,ferns behind the single wooden potting bench,and warm morning light from screen-right. <Picture 4> defines ONE small brass watering can with top carry handle and long narrow open spout. <Picture 5> defines ONE matte teal pot with dark soil,one green tulip stem,two leaves,and one red bud. The botanical identity and pot remain the same while the flower recovers;its drooping reference pose is the INITIAL story state only.",
+        "summary": "Continue the exact same take after watering. The single tulip slowly straightens and opens its red petals;Mia watches this gentle magical recovery and smiles.",
+        "retention_analysis": "One Mia,one stationary teal flower pot,one brass watering can,the same bench and the same right-side morning light throughout. Keep the complete outfit and face from <Picture 1> and <Picture 2>,location from <Picture 3>,can design from <Picture 4>,pot and tulip identity from <Picture 5>. The studio backgrounds do not appear. Preserve the inherited projection exactly:the pot rim,flower,can body and greenhouse glazing retain their apparent sizes and screen positions throughout the continuation. The picture framing is defined by the incoming actual motion context,not by the catalog views. Never reset positions to a reference pose,duplicate a prop,add another flower,cut to an insert,zoom or change lens. Recovery occurs only AFTER water reaches the soil. Inherited motion and actual object positions take priority over a newly imagined pose.",
+        "detailed_description": "This is the continuation AFTER watering is finished. Keep the ACTUAL inherited perspective,object sizes and positions. <Picture 1> and <Picture 2> define the same Mia and olive work outfit;<Picture 3> defines the greenhouse;<Picture 4> defines the ONE brass can that now remains anchored and motionless at its actual inherited bench location throughout;<Picture 5> defines the same single watered tulip in its teal pot. Mia's two empty hands rest flat on the tabletop,well away from the can handle,and remain there as she observes. The spout stays dry. 0.0-2.8 seconds: The same bent stem slowly straightens and lifts its red bud,while the two green leaves rise slightly. The pot and can remain stationary. 2.8-5.6 seconds: The same red bud gently unfolds into one red tulip bloom,a small magical recovery from the completed watering. All existing objects retain their positions;no new flower or vessel appears. 5.6-8.7083 seconds: Mia bends forward at the waist with both palms still braced on the bench,bringing her face beside the upright flower,and smiles quietly at it. Her hands stay away from the can. The filming viewpoint stays in the inherited position for the entire clip. The entire action is flower recovery and Mia's observation,with the one can remaining an unmoving background object.",
+        "overall_soundscape": "Quiet continuous greenhouse air and very faint distant garden birds. Only a soft clothing rustle as Mia leans toward the flower. Watering and can handling have already ended;the bench and props are silent. No dialogue,narrator,music or repeated action sounds.",
+        "non_diegetic_music": "N/A"
+      },
+      "prompt_origin": "manual",
+      "prompt_editor_dirty": false,
+      "prompt_basis": {
+        "title": "Recover and react",
+        "brief": "After watering,the same tulip straightens and opens;Mia leans beside it and smiles.",
+        "duration_s": 8.5,
+        "width": 1248,
+        "height": 704,
+        "references": [
+          {
+            "picture_index": 1,
+            "asset_id": "mia-body",
+            "name": "Mia | greenhouse wardrobe",
+            "image": "pi_greenhouse_mia-body.png",
+            "description": "Three full-body views of one adult Mia, long wavy brown hair,gold dangling earrings,olive cotton jacket with rolled sleeves,ivory T-shirt,charcoal trousers,white sneakers.",
+            "role": "reference",
+            "binding_notes": "Body,hair and complete wardrobe only;one woman,not three;ignore studio background."
+          },
+          {
+            "picture_index": 2,
+            "asset_id": "mia-face",
+            "name": "Mia | face identity",
+            "image": "pi_greenhouse_mia-face.png",
+            "description": "Front,three-quarter and right-facing profile of the same Mia;oval face,brown almond eyes,long wavy dark brown hair,gold dangling earrings,olive jacket and ivory neckline.",
+            "role": "reference",
+            "binding_notes": "Face identity,hair and earrings only;portraits are three views of one woman."
+          },
+          {
+            "picture_index": 3,
+            "asset_id": "greenhouse",
+            "name": "Greenhouse | empty location",
+            "image": "pi_greenhouse_greenhouse.png",
+            "description": "Empty greenhouse,dark green glazing,ferns behind a broad empty wooden bench,warm morning light from screen-right.",
+            "role": "reference",
+            "binding_notes": "Set geometry,bench,materials and daylight only;populate with the independent actor and props."
+          },
+          {
+            "picture_index": 4,
+            "asset_id": "watering-can",
+            "name": "Brass watering can | prop",
+            "image": "pi_greenhouse_watering-can.png",
+            "description": "One small brushed brass can,curved top carry handle,long narrow plain spout pointing left,no shower rose.",
+            "role": "reference",
+            "binding_notes": "One handled prop design,not an extra set or a frozen pose."
+          },
+          {
+            "picture_index": 5,
+            "asset_id": "potted-tulip",
+            "name": "Thirsty red tulip | prop",
+            "image": "pi_greenhouse_potted-tulip.png",
+            "description": "One matte teal rounded ceramic pot,dark soil,one bent green stem,two limp green leaves,one closed red bud drooping toward left.",
+            "role": "reference",
+            "binding_notes": "Pot and botanical identity;drooping reference is the initial story state,not an unchangeable pose."
+          }
+        ],
+        "continuity": {
+          "mode": "motion_context",
+          "previous_shot_id": "shot-2",
+          "context_frames": 5,
+          "audio_context_frames": 18
+        }
+      }
+    }
+  ],
+  "active_shot_id": "shot-1"
+}

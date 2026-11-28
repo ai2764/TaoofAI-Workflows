@@ -1,0 +1,21 @@
+{
+  "ComfyUI": "0.46.3",
+  "comfyui_commit": "cab5f4e13b83c58482cd514afb22ca925e117638",
+  "piFlow_commit": "4355cc47944e3dbfb175d5f4be3f5af0cfdc08f1",
+  "MotionContext_commit": "518c083d11d80fa5920222ad89889924ee4401c9",
+  "SparkH3": "0.2.0; SM89 node; joint-video scope",
+  "Python": "3.12.13",
+  "PyTorch": "2.12.0+cu130",
+  "hardware": "RTX 4090 24GB",
+  "resolution": [
+    1248,
+    704
+  ],
+  "fps": 24,
+  "node_repositories": {
+    "Director": "https://github.com/ai2764/ComfyUI-ShotWorkspace",
+    "piFlow": "https://github.com/Lakonik/ComfyUI-piFlow",
+    "MotionContext": "https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context",
+    "SparkH3": "https://github.com/zechengtang/Spark-H3"
+  }
+}

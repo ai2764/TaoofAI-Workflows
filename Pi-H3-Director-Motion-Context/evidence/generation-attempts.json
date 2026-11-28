@@ -1,0 +1,66 @@
+{
+  "attempts": [
+    {
+      "job_id": "pi2-shot-1",
+      "wall_seconds": 61.7071,
+      "selected_in_comparison": true,
+      "status": "success"
+    },
+    {
+      "job_id": "pi2-shot-2",
+      "wall_seconds": 70.7195,
+      "selected_in_comparison": false,
+      "status": "success"
+    },
+    {
+      "job_id": "pi2-shot-2-ctx5",
+      "wall_seconds": 60.2194,
+      "selected_in_comparison": true,
+      "status": "success"
+    },
+    {
+      "job_id": "pi2-shot-2-r2",
+      "wall_seconds": 69.3373,
+      "selected_in_comparison": false,
+      "status": "success"
+    },
+    {
+      "job_id": "pi2-shot-3-ctx5",
+      "wall_seconds": 61.0257,
+      "selected_in_comparison": false,
+      "status": "success"
+    },
+    {
+      "job_id": "pi2-shot-3-static-can",
+      "wall_seconds": 61.2291,
+      "selected_in_comparison": true,
+      "status": "success"
+    },
+    {
+      "job_id": "pi4-shot-1",
+      "wall_seconds": 84.9728,
+      "selected_in_comparison": true,
+      "status": "success"
+    },
+    {
+      "job_id": "pi4-shot-2",
+      "wall_seconds": 91.1826,
+      "selected_in_comparison": true,
+      "status": "success"
+    },
+    {
+      "job_id": "pi4-shot-3",
+      "wall_seconds": 92.8224,
+      "selected_in_comparison": false,
+      "status": "success"
+    },
+    {
+      "job_id": "pi4-shot-3-static-can",
+      "wall_seconds": 92.5299,
+      "selected_in_comparison": true,
+      "status": "success"
+    }
+  ],
+  "selected_time_definition": "Sum of generation wall times of the3actual clips in each displayed film;prompt/window calibration retakes are itemized separately.",
+  "all_attempts_seconds": 745.7458
+}

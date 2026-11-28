@@ -1,0 +1,80 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "api": "api/2step/shot-1.api.json",
+      "nodes": 25,
+      "links": 39,
+      "schema": "passed",
+      "assets_and_prompt": "passed",
+      "chain": "passed"
+    },
+    {
+      "api": "api/2step/shot-2.api.json",
+      "nodes": 28,
+      "links": 46,
+      "schema": "passed",
+      "assets_and_prompt": "passed",
+      "chain": "passed"
+    },
+    {
+      "api": "api/2step/shot-3.api.json",
+      "nodes": 28,
+      "links": 46,
+      "schema": "passed",
+      "assets_and_prompt": "passed",
+      "chain": "passed"
+    },
+    {
+      "api": "api/4step/shot-1.api.json",
+      "nodes": 25,
+      "links": 39,
+      "schema": "passed",
+      "assets_and_prompt": "passed",
+      "chain": "passed"
+    },
+    {
+      "api": "api/4step/shot-2.api.json",
+      "nodes": 28,
+      "links": 46,
+      "schema": "passed",
+      "assets_and_prompt": "passed",
+      "chain": "passed"
+    },
+    {
+      "api": "api/4step/shot-3.api.json",
+      "nodes": 28,
+      "links": 46,
+      "schema": "passed",
+      "assets_and_prompt": "passed",
+      "chain": "passed"
+    },
+    {
+      "ui": "01-director-pi-h3.json",
+      "nodes": 25,
+      "links": 39,
+      "ui_api_inputs": "passed"
+    },
+    {
+      "ui": "02-director-pi-h3-motion-context.json",
+      "nodes": 28,
+      "links": 46,
+      "ui_api_inputs": "passed"
+    },
+    {
+      "ui": "variants/4step/01-director-pi-h3.json",
+      "nodes": 25,
+      "links": 39,
+      "ui_api_inputs": "passed"
+    },
+    {
+      "ui": "variants/4step/02-director-pi-h3-motion-context.json",
+      "nodes": 28,
+      "links": 46,
+      "ui_api_inputs": "passed"
+    }
+  ],
+  "gpu_jobs_submitted": 0,
+  "schema_source": "existing ComfyUI 0.46.3 object_info, read only",
+  "private_voice_or_weights_included": false
+}

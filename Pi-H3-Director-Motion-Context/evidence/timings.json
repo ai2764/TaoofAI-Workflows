@@ -1,0 +1,62 @@
+{
+  "2": {
+    "total_generation_seconds": 183.1556,
+    "video_seconds": 25,
+    "segments": [
+      {
+        "shot": 1,
+        "new_frames": 192,
+        "new_seconds": 8.0,
+        "generation_wall_seconds": 61.7071,
+        "context_frames": 0,
+        "prompt_id": "473a5b1a-91b2-4c2d-8ef8-5b7ae28f77f0"
+      },
+      {
+        "shot": 2,
+        "new_frames": 204,
+        "new_seconds": 8.5,
+        "generation_wall_seconds": 60.2194,
+        "context_frames": 5,
+        "prompt_id": "1dec667c-a38a-49b6-ae0c-20252f613744"
+      },
+      {
+        "shot": 3,
+        "new_frames": 204,
+        "new_seconds": 8.5,
+        "generation_wall_seconds": 61.2291,
+        "context_frames": 5,
+        "prompt_id": "9193f367-6363-4000-8255-433654d3f9df"
+      }
+    ]
+  },
+  "4": {
+    "total_generation_seconds": 268.6853,
+    "video_seconds": 25,
+    "segments": [
+      {
+        "shot": 1,
+        "new_frames": 192,
+        "new_seconds": 8.0,
+        "generation_wall_seconds": 84.9728,
+        "context_frames": 0,
+        "prompt_id": "04480b38-6557-4527-bcd2-d9bfc8cb5cbb"
+      },
+      {
+        "shot": 2,
+        "new_frames": 204,
+        "new_seconds": 8.5,
+        "generation_wall_seconds": 91.1826,
+        "context_frames": 5,
+        "prompt_id": "8290d41c-be54-4631-88d2-4c6dd37a4498"
+      },
+      {
+        "shot": 3,
+        "new_frames": 204,
+        "new_seconds": 8.5,
+        "generation_wall_seconds": 92.5299,
+        "context_frames": 5,
+        "prompt_id": "7f842e0c-9474-4fc2-a518-54737190c89b"
+      }
+    ]
+  }
+}

@@ -1,0 +1,616 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+      "weight_dtype": "default"
+    },
+    "_meta": {
+      "title": "UNETLoader"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "_meta": {
+      "title": "CLIPLoader"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+    },
+    "_meta": {
+      "title": "VAELoader"
+    }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "_meta": {
+      "title": "VAELoader"
+    }
+  },
+  "5": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "hk-kungfu/indigo-turnaround.png"
+    }
+  },
+  "6": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "clip": [
+        "2",
+        0
+      ],
+      "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+      "strength_model": 1.0,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "7": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "6",
+        0
+      ],
+      "clip": [
+        "6",
+        1
+      ],
+      "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "8": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "7",
+        0
+      ],
+      "clip": [
+        "7",
+        1
+      ],
+      "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+      "strength_model": 0.75,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "9": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "8",
+        0
+      ],
+      "clip": [
+        "8",
+        1
+      ],
+      "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "10": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "9",
+        0
+      ],
+      "clip": [
+        "9",
+        1
+      ],
+      "lora_name": "H3_Combat_V2.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "11": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "10",
+        0
+      ],
+      "clip": [
+        "10",
+        1
+      ],
+      "lora_name": "Motion_Repair.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "12": {
+    "class_type": "MiniMaxH3SigmaShift",
+    "inputs": {
+      "model": [
+        "11",
+        0
+      ],
+      "shift_video": 12.0,
+      "shift_audio": 3.0
+    },
+    "_meta": {
+      "title": "MiniMaxH3SigmaShift"
+    }
+  },
+  "13": {
+    "class_type": "H3MemoryOptimization",
+    "inputs": {
+      "model": [
+        "12",
+        0
+      ],
+      "fused_qkv": "auto",
+      "mlp_memory": "auto",
+      "chunk_rows": 4096,
+      "preserve_precision": true,
+      "precision_mode": "Preserve native",
+      "qkv_streaming_mode": "Auto",
+      "embedding_memory_mode": "Auto",
+      "kitchen_v_memory_mode": "Standard"
+    },
+    "_meta": {
+      "title": "H3MemoryOptimization"
+    }
+  },
+  "14": {
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "inputs": {
+      "clip": [
+        "11",
+        1
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "audio_vae": [
+        "4",
+        0
+      ],
+      "prompt": "{\"subject_definitions\": \"wushu_action, camera motion. Exactly the original two adult male workmen in their old Hong Kong service courtyard. Picture1 supplies lean indigo A identity, tousled black hair, indigo rolled-sleeve jacket, ivory undershirt, tan trousers and cloth shoes. Picture2 supplies stockier burgundy B identity, mature square face, brushed-back short hair, burgundy SHORT-SLEEVE shirt, charcoal vest/trousers and cloth shoes. Picture3 supplies the empty old yard, green shutter on left, damp concrete, warm left cage lamp and cool rear fluorescent. Exactly these two men, no other people, Tao, Mia or new clothing.\", \"summary\": \"Finish the actual moving exchange once, then both partners release their guards and step apart.\", \"retention_analysis\": \"The connected actual22-frame video at frame0 continues the real existing camera, bodies, support and hand state in BOTH low/high AddGuide paths. Start already in that same yard and real moving state, not a new entrance or posed portrait. The three pictures provide each one man identity/costume and the empty yard only. Maintain actual sides and faces through natural expressions. This is visual multi-frame conditioning, not pixel hard-lock or Motion Repair. No dialogue, broad smile or grey background scene.\", \"detailed_description\": \"Inherit the supplied actual22-frame moving exchange exactly as it is: the receiving arm and supporting step are already in progress. Let that SAME current response finish, not a fresh wind-up or new first punch. The other man yields one short step and redirects the approaching hand, separating the arms. That separation ends the spar: both lower their hands naturally, breathe, exchange a restrained approving look and take an ordinary small step apart. Remain relaxed and looking at the partner until the end. No subsequent attack, lunging back in, restart, new kick, laugh, prayer hands or formal pose. One shared medium-wide/full-body camera continues the actual side and courtyard framing. Keep the old two faces, outfits and practical light. Dry footsteps and breath only, no spoken line or music.\", \"overall_soundscape\": \"Dry cloth/forearm sounds only at visible contacts, supporting cloth-shoe scuffs, nonverbal exhalations and quiet workshop air. No speech, score, canned impact sequence or reference audio.\", \"non_diegetic_music\": \"N/A\"}",
+      "width": 512,
+      "height": 288,
+      "length": 158,
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "39",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "40",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MiniMaxH3ReferenceToVideo"
+    }
+  },
+  "15": {
+    "class_type": "MiniMaxH3SemanticBridgeConfigT8",
+    "inputs": {
+      "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+      "enabled": true,
+      "alpha": 0.1,
+      "magnitude_match": "per_token",
+      "token_scope": "all_tokens",
+      "device": "auto",
+      "chunk_tokens": 256
+    },
+    "_meta": {
+      "title": "MiniMaxH3SemanticBridgeConfigT8"
+    }
+  },
+  "16": {
+    "class_type": "MiniMaxH3SemanticBridgeApplyT8",
+    "inputs": {
+      "conditioning": [
+        "52",
+        0
+      ],
+      "semantic_bridge": [
+        "15",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MiniMaxH3SemanticBridgeApplyT8"
+    }
+  },
+  "17": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "conditioning": [
+        "16",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "BasicGuider"
+    }
+  },
+  "18": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 2026120301
+    },
+    "_meta": {
+      "title": "RandomNoise"
+    }
+  },
+  "19": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "_meta": {
+      "title": "KSamplerSelect"
+    }
+  },
+  "20": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "scheduler": "simple",
+      "steps": 12,
+      "denoise": 1.0
+    },
+    "_meta": {
+      "title": "BasicScheduler"
+    }
+  },
+  "21": {
+    "class_type": "H3SigmaRefiner",
+    "inputs": {
+      "sigmas": [
+        "20",
+        0
+      ],
+      "extra_steps": 1,
+      "start_at_sigma": 0.2,
+      "end_at_sigma": 0.0,
+      "spacing": "cosine"
+    },
+    "_meta": {
+      "title": "H3SigmaRefiner"
+    }
+  },
+  "22": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "18",
+        0
+      ],
+      "guider": [
+        "17",
+        0
+      ],
+      "sampler": [
+        "19",
+        0
+      ],
+      "sigmas": [
+        "21",
+        0
+      ],
+      "latent_image": [
+        "14",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "SamplerCustomAdvanced"
+    }
+  },
+  "23": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "22",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "24": {
+    "class_type": "MinimaxH3LatentUpscaler3D",
+    "inputs": {
+      "latent": [
+        "23",
+        0
+      ],
+      "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+      "mode": "target dimensions",
+      "mode.width": 1280,
+      "mode.height": 704,
+      "align": 32,
+      "enable_temporal_chunking": true,
+      "force_unload": true,
+      "device": "cuda",
+      "precision": "bf16"
+    },
+    "_meta": {
+      "title": "MinimaxH3LatentUpscaler3D"
+    }
+  },
+  "25": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": [
+        "24",
+        0
+      ],
+      "audio_latent": [
+        "23",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "26": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "18",
+        0
+      ],
+      "guider": [
+        "55",
+        0
+      ],
+      "sampler": [
+        "19",
+        0
+      ],
+      "sigmas": [
+        "21",
+        0
+      ],
+      "latent_image": [
+        "25",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "SamplerCustomAdvanced"
+    }
+  },
+  "27": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "26",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "28": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "27",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAEDecode"
+    }
+  },
+  "29": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "27",
+        1
+      ],
+      "vae": [
+        "4",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAEDecodeAudio"
+    }
+  },
+  "30": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "28",
+        0
+      ],
+      "audio": [
+        "29",
+        0
+      ],
+      "fps": 24.0,
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "codec": "none"
+    },
+    "_meta": {
+      "title": "CreateVideo"
+    }
+  },
+  "31": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "30",
+        0
+      ],
+      "filename_prefix": "hk-kungfu/05-continuation-ending",
+      "format": "auto",
+      "format.codec": "h264",
+      "format.codec.encoding": "auto"
+    },
+    "_meta": {
+      "title": "SaveVideo"
+    }
+  },
+  "39": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "hk-kungfu/burgundy-turnaround.png"
+    }
+  },
+  "40": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "hk-kungfu/empty-yard.png"
+    }
+  },
+  "50": {
+    "class_type": "LoadVideo",
+    "inputs": {
+      "file": "hk-kungfu/ending-tail22.mp4"
+    }
+  },
+  "51": {
+    "class_type": "GetVideoComponents",
+    "inputs": {
+      "video": [
+        "50",
+        0
+      ]
+    }
+  },
+  "52": {
+    "class_type": "MiniMaxH3AddGuide",
+    "inputs": {
+      "positive": [
+        "14",
+        0
+      ],
+      "latent": [
+        "14",
+        1
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "image": [
+        "51",
+        0
+      ],
+      "frame_idx": 0
+    }
+  },
+  "53": {
+    "class_type": "MiniMaxH3AddGuide",
+    "inputs": {
+      "positive": [
+        "14",
+        0
+      ],
+      "latent": [
+        "25",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "image": [
+        "51",
+        0
+      ],
+      "frame_idx": 0
+    }
+  },
+  "54": {
+    "class_type": "MiniMaxH3SemanticBridgeApplyT8",
+    "inputs": {
+      "conditioning": [
+        "53",
+        0
+      ],
+      "semantic_bridge": [
+        "15",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MiniMaxH3SemanticBridgeApplyT8"
+    }
+  },
+  "55": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "conditioning": [
+        "54",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "BasicGuider"
+    }
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+      "weight_dtype": "default"
+    },
+    "_meta": {
+      "title": "UNETLoader"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "_meta": {
+      "title": "CLIPLoader"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+    },
+    "_meta": {
+      "title": "VAELoader"
+    }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "_meta": {
+      "title": "VAELoader"
+    }
+  },
+  "5": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "hk-kungfu/courtyard-two-workmen.png"
+    },
+    "_meta": {
+      "title": "LoadImage"
+    }
+  },
+  "6": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "clip": [
+        "2",
+        0
+      ],
+      "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+      "strength_model": 1.0,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "7": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "6",
+        0
+      ],
+      "clip": [
+        "6",
+        1
+      ],
+      "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "8": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "7",
+        0
+      ],
+      "clip": [
+        "7",
+        1
+      ],
+      "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+      "strength_model": 0.75,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "9": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "8",
+        0
+      ],
+      "clip": [
+        "8",
+        1
+      ],
+      "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "10": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "9",
+        0
+      ],
+      "clip": [
+        "9",
+        1
+      ],
+      "lora_name": "H3_Combat_V2.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "11": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "10",
+        0
+      ],
+      "clip": [
+        "10",
+        1
+      ],
+      "lora_name": "Motion_Repair.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "12": {
+    "class_type": "MiniMaxH3SigmaShift",
+    "inputs": {
+      "model": [
+        "11",
+        0
+      ],
+      "shift_video": 12.0,
+      "shift_audio": 3.0
+    },
+    "_meta": {
+      "title": "MiniMaxH3SigmaShift"
+    }
+  },
+  "13": {
+    "class_type": "H3MemoryOptimization",
+    "inputs": {
+      "model": [
+        "12",
+        0
+      ],
+      "fused_qkv": "auto",
+      "mlp_memory": "auto",
+      "chunk_rows": 4096,
+      "preserve_precision": true,
+      "precision_mode": "Preserve native",
+      "qkv_streaming_mode": "Auto",
+      "embedding_memory_mode": "Auto",
+      "kitchen_v_memory_mode": "Standard"
+    },
+    "_meta": {
+      "title": "H3MemoryOptimization"
+    }
+  },
+  "14": {
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "inputs": {
+      "clip": [
+        "11",
+        1
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "audio_vae": [
+        "4",
+        0
+      ],
+      "prompt": "{\"subject_definitions\": \"<Subject 1> is the adult hero on the left in <Picture 1>, indigo rolled-sleeve cotton jacket, off-white vest, tan trousers and black cloth shoes, period dark hair. He fights grounded short-bridge kung fu with bent knees, forearm bridges, palm checks and compact body punches. His pose and facing direction always follow the action and his opponent, never the standing pose of the reference picture.\\n<Subject 4> is the adult opponent on the right in <Picture 1>, burgundy short-sleeve shirt, dark vest, charcoal trousers and black cloth shoes. He presses with straight punches, short hooks and strong planted forearm blocks. His pose and facing direction always follow the action and his opponent, never the standing pose of the reference picture.\\n<Subject 2> is the aged Hong Kong service courtyard in <Picture 1>: green shutter, old pipes, intact plaster wall, wooden crates, drum, damp concrete, tungsten cage lamp upper left and rear fluorescent tube. These objects stay intact and in place throughout this video. Exactly two men, empty hands, no weapons.\\n<Subject 3> is early-1980s Hong Kong live-action kung fu cinema: natural 35mm film texture, warm tungsten key and cool rear fluorescent light, period cotton clothes and cloth shoes. Human weight and contact, no supernatural effects, no modern objects.\", \"summary\": \"[reference generation] A 10-second grounded short-bridge duel: the burgundy opponent presses, the indigo hero receives the blows on forearm bridges, seals an arm and counters to the body; the opponent regains the inside line, but a final palm forces him back two steps. Every exchange shown whole from wind-up to visible reaction. No dialogue or subtitles are present.\", \"retention_analysis\": \"<Subject 1> and <Subject 4>: fully_preserved - both faces, hair, cotton costumes and cloth shoes from <Picture 1> remain consistent. <Subject 2>: fully_preserved - courtyard geography, undamaged objects and practical lights remain consistent. <Subject 3>: period live-action realism throughout. Hero remains screen left, opponent screen right; camera stays south of the east-west fight axis.\", \"detailed_description\": \"Each shot holds complete exchanges, every one shown from the wind-up, through the block, to the visible reaction of the one who is hit. Tight short-bridge technique, countable limbs, grounded feet. Real-time action with only brief impact emphasis; physical cloth and dust, no glowing energy.\\n\\n[Shot 1] At 00:00.000, continuing from the engaged reference, low-angle wide shot, <Subject 1> on the left and <Subject 4> on the right, both pairs of shoes visible. Within the first 1 second, <Subject 4> drives his extended right punch forward; <Subject 1> slaps his straight punch aside with an open palm, his left foot edging outside the opponent's right foot. <Subject 4> follows with a left straight; their forearms smash together with a ringing crack, both settling their weight through bent knees as dust scatters at their shoes. <Subject 1> dissipates the force through his rear leg and returns his checking hand to center. Rapid rhythm without drag. Tungsten light catches sweat, the camera makes a small push-in, no crossing the axis.\\n\\n[Shot 2] At 00:02.000, the camera cuts to a dynamic tracking shot circling the two at waist height through a small arc on the same south side, <Subject 1> on the left and <Subject 4> on the right. <Subject 4> throws a straight punch that <Subject 1> catches on his palm, then presses the wrist down with zero lag. <Subject 1> steps inside the guard and drives a short right punch into the ribs; <Subject 4> closes his elbow, the forearm takes the impact and his sleeve snaps. The hero retracts and delivers a left body punch through the opening; the vest compresses before the opponent folds slightly and his rear shoe scrapes backward. Brief slow-motion holds the moment of contact, then the rhythm instantly doubles; every exchange is answered with zero lag. Warm light stays on their faces, dust at their feet.\\n\\n[Shot 3] At 00:04.500, the camera cuts to a wide-angle low angle with a rising crane shot, staying on the same side, <Subject 1> on the left and <Subject 4> on the right. <Subject 4> turns his elbow inward to peel the checking hand away and answers with a compact hook. <Subject 1> ducks under the hook so close the fist ruffles his hair with its wind pressure, then drives his forearm against the opponent's upper arm to stop the next punch. Their forearms collide, both shoulders jolt and dust drifts off their cotton sleeves. <Subject 4> plants his back foot and raises his other forearm, regaining a tight guard rather than freezing. High-frequency camera shake on each impact, kept small enough to read both hands. Tungsten light and cool backlight remain practical and steady, rapid rhythm without drag.\\n\\n[Shot 4] At 00:06.500, a tight over-shoulder close-up from behind <Subject 4>, the camera looks over <Subject 4>'s shoulder at <Subject 1>'s face, his eyes locked on <Subject 4>. His breathing is calm; the dust hangs between them in the stillness. Sweat shines in the warm light, his jaw tense, the opponent's burgundy shoulder soft at the right edge. The camera freezes on a close-up for an instant, with stable framing and quiet cloth movement. The hands remain below frame in the existing guard, no new attack in this one-second breath. No dialogue; gaze stays on his opponent.\\n\\n[Shot 5] At 00:07.500, the camera cuts to a low-angle half orbit around the two, confined to the south side, then a slow pull-back wide establishing shot, stable framing. <Subject 4> steps in with one final right straight; <Subject 1> turns it outward with his left forearm and thrusts the heel of his right palm into <Subject 4>'s upper chest in one fluid motion. Show palm contact and shirt compression first, then the shoulders recoil, then the back foot takes weight. The opponent stumbles back two short steps toward screen right, cloth shoes scuffing and scattering damp dust, never leaving the ground. The hero follows one planted step and lowers the striking palm into guard. Both remain facing each other, two arm lengths apart; <Subject 4> winded with forearms raised, <Subject 1> controlling the space. Dust slowly settles in the tungsten light. Keep the wall and lamp intact, hold the full-body ending through the final frame.\", \"overall_soundscape\": \"Clear, separated combat sounds, each exchange heard whole: dry forearm cracks, sleeve snaps, two compact body thuds, one firm palm impact, shoes scraping damp concrete, forceful nonverbal exhalations. Quiet distant ventilation. Physical centered Foley, no spoken words, no music.\", \"non_diegetic_music\": \"N/A\"}",
+      "width": 512,
+      "height": 288,
+      "length": 243,
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MiniMaxH3ReferenceToVideo"
+    }
+  },
+  "15": {
+    "class_type": "MiniMaxH3SemanticBridgeConfigT8",
+    "inputs": {
+      "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+      "enabled": true,
+      "alpha": 0.1,
+      "magnitude_match": "per_token",
+      "token_scope": "all_tokens",
+      "device": "auto",
+      "chunk_tokens": 256
+    },
+    "_meta": {
+      "title": "MiniMaxH3SemanticBridgeConfigT8"
+    }
+  },
+  "16": {
+    "class_type": "MiniMaxH3SemanticBridgeApplyT8",
+    "inputs": {
+      "conditioning": [
+        "14",
+        0
+      ],
+      "semantic_bridge": [
+        "15",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MiniMaxH3SemanticBridgeApplyT8"
+    }
+  },
+  "17": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "conditioning": [
+        "16",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "BasicGuider"
+    }
+  },
+  "18": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 2026120301
+    },
+    "_meta": {
+      "title": "RandomNoise"
+    }
+  },
+  "19": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "_meta": {
+      "title": "KSamplerSelect"
+    }
+  },
+  "20": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "scheduler": "simple",
+      "steps": 12,
+      "denoise": 1.0
+    },
+    "_meta": {
+      "title": "BasicScheduler"
+    }
+  },
+  "21": {
+    "class_type": "H3SigmaRefiner",
+    "inputs": {
+      "sigmas": [
+        "20",
+        0
+      ],
+      "extra_steps": 1,
+      "start_at_sigma": 0.2,
+      "end_at_sigma": 0.0,
+      "spacing": "cosine"
+    },
+    "_meta": {
+      "title": "H3SigmaRefiner"
+    }
+  },
+  "22": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "18",
+        0
+      ],
+      "guider": [
+        "17",
+        0
+      ],
+      "sampler": [
+        "19",
+        0
+      ],
+      "sigmas": [
+        "21",
+        0
+      ],
+      "latent_image": [
+        "14",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "SamplerCustomAdvanced"
+    }
+  },
+  "23": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "22",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "24": {
+    "class_type": "MinimaxH3LatentUpscaler3D",
+    "inputs": {
+      "latent": [
+        "23",
+        0
+      ],
+      "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+      "mode": "target dimensions",
+      "mode.width": 1024,
+      "mode.height": 576,
+      "align": 32,
+      "enable_temporal_chunking": true,
+      "force_unload": true,
+      "device": "cuda",
+      "precision": "bf16"
+    },
+    "_meta": {
+      "title": "MinimaxH3LatentUpscaler3D"
+    }
+  },
+  "25": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": [
+        "24",
+        0
+      ],
+      "audio_latent": [
+        "23",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "26": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "18",
+        0
+      ],
+      "guider": [
+        "17",
+        0
+      ],
+      "sampler": [
+        "19",
+        0
+      ],
+      "sigmas": [
+        "21",
+        0
+      ],
+      "latent_image": [
+        "25",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "SamplerCustomAdvanced"
+    }
+  },
+  "27": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "26",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "28": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "27",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAEDecode"
+    }
+  },
+  "29": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "27",
+        1
+      ],
+      "vae": [
+        "4",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAEDecodeAudio"
+    }
+  },
+  "30": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "28",
+        0
+      ],
+      "audio": [
+        "29",
+        0
+      ],
+      "fps": 24.0,
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "codec": "none"
+    },
+    "_meta": {
+      "title": "CreateVideo"
+    }
+  },
+  "31": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "30",
+        0
+      ],
+      "filename_prefix": "hk-kungfu/02-original-action",
+      "format": "auto",
+      "format.codec": "h264",
+      "format.codec.encoding": "auto"
+    },
+    "_meta": {
+      "title": "SaveVideo"
+    }
+  }
+}

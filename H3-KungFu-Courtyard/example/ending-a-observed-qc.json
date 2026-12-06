@@ -1,0 +1,8 @@
+{
+  "visual_review": "Full4fps actually viewed: supplied moving leg/hand prefix corresponds to main tail; continuation completes a short hand response then low wrist control about2-3.25s, releases and steps apart from3.5s through end. No settled farewell then sudden new round.",
+  "limitations": [
+    "Low wrist control lasts about1second",
+    "Small timing imperfections remain"
+  ],
+  "selected": true
+}

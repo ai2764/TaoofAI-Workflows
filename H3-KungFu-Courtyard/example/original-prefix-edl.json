@@ -1,0 +1,39 @@
+[
+  {
+    "id": "request-opening-b",
+    "source": "outputs/request-opening-b.mp4",
+    "in_frame": 0,
+    "out_frame": 119,
+    "reason": "OpeningB retains courtyard behind readable original-like mature faces. Keep request and acceptance before temporal guide suffix; discard generated overlap119-158 and use original intro instead. Model still added prayer hands despite negative prompt; keep as a limited performance error.",
+    "source_sha256": "0522aa3ad085004e0626d7c2bf2072c44faa98d913ad23b8b1259ddf4137d6f7",
+    "source_in_frame": 0,
+    "source_out_frame_exclusive": 119,
+    "timeline_start_frame": 0,
+    "timeline_end_frame_exclusive": 119,
+    "duration_seconds": 4.958333333333333
+  },
+  {
+    "id": "existing-introduction",
+    "source": "outputs/original-intro.mp4",
+    "preserve_bitstream": true,
+    "reason": "Original eight-second introduction kept whole; guide suffix is not duplicated. Original introduction/action spacing jump remains.",
+    "source_sha256": "672651ca51d1c75f0ebcdfa4fbff6354b10329a09b6324f32d6e8a39b927f71e",
+    "source_in_frame": 0,
+    "source_out_frame_exclusive": 192,
+    "timeline_start_frame": 119,
+    "timeline_end_frame_exclusive": 311,
+    "duration_seconds": 8.0
+  },
+  {
+    "id": "approved-action-core",
+    "source": "outputs/original-action.mp4",
+    "preserve_bitstream": true,
+    "reason": "All243 approved action frames preserved with original H264 packets, no retime/interpolation; decoded frame hash verification required.",
+    "source_sha256": "2270dd2c2cc61bbbfde781b15ef9958bbc95cbc86ab5edfca6128afc1c029bff",
+    "source_in_frame": 0,
+    "source_out_frame_exclusive": 243,
+    "timeline_start_frame": 311,
+    "timeline_end_frame_exclusive": 554,
+    "duration_seconds": 10.125
+  }
+]

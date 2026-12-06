@@ -1,0 +1,54 @@
+{
+  "fps": 24,
+  "frames": 911,
+  "seconds": 37.958333333333336,
+  "sources": [
+    {
+      "source": "outputs/v2-prefix.mp4",
+      "sha256": "7938dac91e2d19a63da9f27b20640de5a02c608129fff7fc0a13c170a8e92c6d",
+      "bytes": 15129555,
+      "source_frames": 707,
+      "width": 1024,
+      "height": 576,
+      "fps": "24/1",
+      "in_frame": 0,
+      "out_frame": 554,
+      "frames": 554,
+      "role": "Original complete beginning, original intro and original fight-v2 including requested face/arm closeup; exclude old farewell",
+      "timeline_in": 0,
+      "timeline_out": 554
+    },
+    {
+      "source": "outputs/main-a.mp4",
+      "sha256": "148b026e5f4253481cd338ad2714059ce4b8704e3b0d973c5f44af94385a4c57",
+      "bytes": 7753841,
+      "source_frames": 243,
+      "width": 1280,
+      "height": 704,
+      "fps": "24/1",
+      "in_frame": 22,
+      "out_frame": 243,
+      "frames": 221,
+      "role": "New round after real22-frame continuation prefix",
+      "timeline_in": 554,
+      "timeline_out": 775
+    },
+    {
+      "source": "outputs/ending-a.mp4",
+      "sha256": "7964285f23f849167b6ab46d60bd674e0730beb70842ed5665c41e8c774cd5c7",
+      "bytes": 4728674,
+      "source_frames": 158,
+      "width": 1280,
+      "height": 704,
+      "fps": "24/1",
+      "in_frame": 22,
+      "out_frame": 158,
+      "frames": 136,
+      "role": "Actual selected main22 continuation; extra short exchange then visible relaxed separation",
+      "timeline_in": 775,
+      "timeline_out": 911
+    }
+  ],
+  "transitions": "Plain cuts, no internal trims/retime; actual22 prefixes omitted once",
+  "encode": "Flatten original sources once to1280x704; old source is1024x576. No claim of original704 resolution."
+}

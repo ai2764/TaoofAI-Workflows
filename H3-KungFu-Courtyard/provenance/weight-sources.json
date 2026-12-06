@@ -1,0 +1,119 @@
+[
+  {
+    "repo": "JOKER141/MiniMax-H3-General-Motion-Continuity-Repair",
+    "revision": "1676b352bb9f62407f76aee2ad55db2f36d04471",
+    "source_file": "Motion_Repair.safetensors",
+    "bytes": 155110272,
+    "sha256": "a678a3657cefd5c2c2712f892da2f71be53c3f252e335557e918854f8abc579f",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/JOKER141/MiniMax-H3-General-Motion-Continuity-Repair"
+  },
+  {
+    "repo": "Jojocodex/minimax-h3-Camera-Motion-lora",
+    "revision": "fac88d6196ca84f3cee014ec79c71dc73572ab0a",
+    "source_file": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+    "bytes": 155109680,
+    "sha256": "9d7d98d7377f56efed3aa7d507f767936112d208906f49908ec9a8ae912be88b",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/Jojocodex/minimax-h3-Camera-Motion-lora"
+  },
+  {
+    "repo": "Jojocodex/minimax-h3-spatial-physics-lora",
+    "revision": "476b24df28b9b7cc5481b750469698f5cc4b0558",
+    "source_file": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+    "bytes": 155109672,
+    "sha256": "7d14f3701560068e7004159c8b2a7278bd2dbfc9e5e3b60d0bc9aef6c049919d",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/Jojocodex/minimax-h3-spatial-physics-lora"
+  },
+  {
+    "repo": "RunningHubAI/rh-minimax-h3v0.1-feihouremix-v0.6-compat-v001.safetensors-lora",
+    "revision": "8a32e88f81ce143f57875d41fc93fbb95ade6ee2",
+    "source_file": "Minimax H3真实电影质感V0.1_FeiHouRemix_v0.6_compat_v001_T8.safetensors",
+    "bytes": 333614984,
+    "sha256": "84e0b06db775b37d5b28b3ea51d28d045faf4fc95de634f32bf35b850ff8b7eb",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/RunningHubAI/rh-minimax-h3v0.1-feihouremix-v0.6-compat-v001.safetensors-lora"
+  },
+  {
+    "repo": "RunningHubAI/rh-lightx2v-hybrid-4to8step-turbo-r48-dasiwaref2vahybridv1-curveproj1025-compat-v001-t8-lora",
+    "revision": "380eebe5047ef2d8c45ca3f85281052639a508e0",
+    "source_file": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+    "bytes": 950232668,
+    "sha256": "4c74f37883d789256f9af029f4058a52e847a3a06dbdf62a53e5cc78da4ed085",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/RunningHubAI/rh-lightx2v-hybrid-4to8step-turbo-r48-dasiwaref2vahybridv1-curveproj1025-compat-v001-t8-lora"
+  },
+  {
+    "repo": "Jojocodex/wushu-action-v7-minimax-h3-fl2va-ref2va-lora",
+    "revision": "4808de9b30812e00c027a05befba283250015d96",
+    "source_file": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+    "bytes": 596451088,
+    "sha256": "2fdc4a990591abfeb6fa4bc83b7c1974dcac0a6132c982ef386cd6243790be64",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/Jojocodex/wushu-action-v7-minimax-h3-fl2va-ref2va-lora"
+  },
+  {
+    "repo": "Jojocodex/wushu-action-v7-minimax-h3-fl2va-ref2va-lora",
+    "revision": "6f1eaf28b44ebd85ca0f39d0ee4a88c48c19879e",
+    "source_file": "wushu_action_v7_fl2va_aitoolkit_NO-ADALN_pruned-int8convrot_2000step.safetensors",
+    "bytes": 310167928,
+    "sha256": "d4cbcf6be4142c369f111fe8f170aa28ec50fe1ce88ae6a32fa4a3beda270cc0",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/Jojocodex/wushu-action-v7-minimax-h3-fl2va-ref2va-lora"
+  },
+  {
+    "repo": "Jojocodex/minimax-h3-wushu-action-lora",
+    "revision": "2fcd16cf77d1af1db41ea4e8b782a493a6ea87c8",
+    "source_file": "old/wushu_action_h3_lora_v5_3000_fl2va_no-adaln.safetensors",
+    "bytes": 155109672,
+    "sha256": "136c16924f7413f0edb1c439f29c1e4c9da13d2cf07117c4e46556691193aa16",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/Jojocodex/minimax-h3-wushu-action-lora"
+  },
+  {
+    "repo": "Jojocodex/minimax-h3-wushu-action-lora",
+    "revision": "2fcd16cf77d1af1db41ea4e8b782a493a6ea87c8",
+    "source_file": "old/KungFu_MiniMaxH3_LoRA_step4500_fl2va_no-adaln.safetensors",
+    "bytes": 155109848,
+    "sha256": "301fe157279dbbe04915e3ec6b3f13ad9e14ede33a6c007c7dc1d33152c0064f",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/Jojocodex/minimax-h3-wushu-action-lora"
+  },
+  {
+    "repo": "t8star/Semantic-Bridge-Comfy",
+    "revision": "f6526b95cb20c6f8cde073b09bbe83bb3edfa802",
+    "source_file": "models/semantic_bridge/t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+    "bytes": 22046928,
+    "sha256": "601769d0c6311628840a7bc5896b2a1035661f0ae2bddc602b782b955c95d3d8",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/t8star/Semantic-Bridge-Comfy"
+  },
+  {
+    "repo": "LBH-123-AI/Minimax_h3_latent_Upscaler",
+    "revision": "85a0187096046badc0a71ab6bd6be182ab06c0f4",
+    "source_file": "minimax_h3_latent_upscaler_3d_conv_v1/minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors",
+    "bytes": 690592992,
+    "sha256": "4f57821f5837f32f7142b67d815606dbd7550f194e5c769f7d6c3f83b146a5e6",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/LBH-123-AI/Minimax_h3_latent_Upscaler"
+  },
+  {
+    "repo": "JOKER141/MiniMax-H3-Combat-Base-V2",
+    "revision": "7b3c5b7157d66517f5bd8f5d3fa8fd2c66bc4d11",
+    "source_file": "H3_Combat_V2.safetensors",
+    "bytes": 155110280,
+    "sha256": "5b3edb09e9d6029439badf9bc9db4ba4a355ae679b0810888de82c4793c0bac8",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/JOKER141/MiniMax-H3-Combat-Base-V2"
+  },
+  {
+    "repo": "RunningHubAI/rh-minimax-h3-fl2v-turbo-8step-v1.0-768p-comfyui-resized-avg-rank-64-bf16.safetensors-lora",
+    "revision": "059391ca80a7fccbfcefc2f360286cfcb93fe4dc",
+    "source_file": "minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_resized_avg_rank_64_bf16.safetensors",
+    "bytes": 971632840,
+    "sha256": "67aae9fc09f78afc76b6e3866dba6159accca79f3b548041dd32b19c8226d825",
+    "verified_lfs": true,
+    "url": "https://huggingface.co/RunningHubAI/rh-minimax-h3-fl2v-turbo-8step-v1.0-768p-comfyui-resized-avg-rank-64-bf16.safetensors-lora"
+  }
+]

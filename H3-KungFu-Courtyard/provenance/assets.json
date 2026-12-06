@@ -1,0 +1,72 @@
+[
+  {
+    "file": "inputs/courtyard-two-workmen.png",
+    "sha256": "07810602c56709624a08eeff9a8a5d65c22433da00567a64a052935bcbf219b1",
+    "bytes": 2590081,
+    "role": "Original generated two-men courtyard reference; Picture1 in original intro/core",
+    "provenance": "h3-film-types/hk-hard-bridge-1982/reference-v1.png"
+  },
+  {
+    "file": "inputs/indigo-portrait.png",
+    "sha256": "bf3ee1ea1735e4b1e65b2c8d899664c0ae5aa99a2210812597245eb55efada81",
+    "bytes": 2097992,
+    "role": "Request opening Picture2",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v2/references/indigo-identity.png"
+  },
+  {
+    "file": "inputs/burgundy-portrait.png",
+    "sha256": "6671143ec32f5267136add9aff3dd4622be535291f5d90cbaf7d93ab1e435d51",
+    "bytes": 2070713,
+    "role": "Request opening Picture3",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v2/references/burgundy-identity.png"
+  },
+  {
+    "file": "inputs/indigo-turnaround.png",
+    "sha256": "92071b9bbd514d756344ee469e055722a310cad88a9d5814ef5440ec140b8745",
+    "bytes": 1897960,
+    "role": "New main/ending Picture1",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v34-continuity-repair/references/v33-indigo-grey-turnaround.png"
+  },
+  {
+    "file": "inputs/burgundy-turnaround.png",
+    "sha256": "f1c5ecf5ade72ab77254e1dabe99e9b105977c0476f54f4e525a0fdf9cd7104d",
+    "bytes": 1932158,
+    "role": "New main/ending Picture2",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v34-continuity-repair/references/v33-burgundy-grey-turnaround.png"
+  },
+  {
+    "file": "inputs/empty-yard.png",
+    "sha256": "99af157235e9f0a0658928a9010313368c7687754c00d3fe0c7c7b4d09ccb6a0",
+    "bytes": 2684809,
+    "role": "New main/ending Picture3",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v34-continuity-repair/references/v33-empty-original-yard.png"
+  },
+  {
+    "file": "inputs/opening-head39.mp4",
+    "sha256": "509422d50c60aae5cd3e0498abe9bf8319e483c987d95214d20505ea4c2a3b74",
+    "bytes": 9262323,
+    "role": "Original intro frames [0,39), silent; opening suffix guide at frame119",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v2/references/opening_context-39frames.mp4"
+  },
+  {
+    "file": "inputs/main-tail22.mp4",
+    "sha256": "08600507f4c388646558cf3a88231a1354705ba461af18b17f8b86d682063fd1",
+    "bytes": 5352704,
+    "role": "V2 assembled frames [532,554), silent, main guide at0",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v34-continuity-repair/main-a/source-tail22.mp4"
+  },
+  {
+    "file": "inputs/ending-tail22.mp4",
+    "sha256": "bbd34d523e71dd7d4d7a3e61cc37ffb6441c1ef0c435756ebd476f94fc769d06",
+    "bytes": 7911005,
+    "role": "Selected v34 main frames [221,243), silent, ending guide at0",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v34-continuity-repair/ending-a/source-tail22.mp4"
+  },
+  {
+    "file": "inputs/episode-source-tail22.mp4",
+    "sha256": "45720c3b9939c5b0e22eb859d0d0f379c288359447130b12223f9e8614d42521",
+    "bytes": 6660359,
+    "role": "Historical turn-a guide for teaching production graph; not v34",
+    "provenance": "hk-kungfu-tech-share-20261203/film/v21-v20-continuous/turn-a/source-tail22.mp4"
+  }
+]

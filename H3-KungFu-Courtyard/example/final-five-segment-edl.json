@@ -1,0 +1,62 @@
+{
+  "fps": 24,
+  "frames": 911,
+  "out_exclusive": true,
+  "sources": [
+    {
+      "source": "outputs/request-opening-b.mp4",
+      "in_frame": 0,
+      "out_frame": 119,
+      "timeline_in": 0,
+      "timeline_out": 119,
+      "sha256": "0522aa3ad085004e0626d7c2bf2072c44faa98d913ad23b8b1259ddf4137d6f7"
+    },
+    {
+      "source": "outputs/original-intro.mp4",
+      "in_frame": 0,
+      "out_frame": 192,
+      "timeline_in": 119,
+      "timeline_out": 311,
+      "sha256": "672651ca51d1c75f0ebcdfa4fbff6354b10329a09b6324f32d6e8a39b927f71e"
+    },
+    {
+      "source": "outputs/original-action.mp4",
+      "in_frame": 0,
+      "out_frame": 243,
+      "timeline_in": 311,
+      "timeline_out": 554,
+      "sha256": "2270dd2c2cc61bbbfde781b15ef9958bbc95cbc86ab5edfca6128afc1c029bff"
+    },
+    {
+      "source": "outputs/main-a.mp4",
+      "sha256": "148b026e5f4253481cd338ad2714059ce4b8704e3b0d973c5f44af94385a4c57",
+      "bytes": 7753841,
+      "source_frames": 243,
+      "width": 1280,
+      "height": 704,
+      "fps": "24/1",
+      "in_frame": 22,
+      "out_frame": 243,
+      "frames": 221,
+      "role": "New round after real22-frame continuation prefix",
+      "timeline_in": 554,
+      "timeline_out": 775
+    },
+    {
+      "source": "outputs/ending-a.mp4",
+      "sha256": "7964285f23f849167b6ab46d60bd674e0730beb70842ed5665c41e8c774cd5c7",
+      "bytes": 4728674,
+      "source_frames": 158,
+      "width": 1280,
+      "height": 704,
+      "fps": "24/1",
+      "in_frame": 22,
+      "out_frame": 158,
+      "frames": 136,
+      "role": "Actual selected main22 continuation; extra short exchange then visible relaxed separation",
+      "timeline_in": 775,
+      "timeline_out": 911
+    }
+  ],
+  "note": "V35 adds music to this V34 picture edit. Original segments1024x576, new main/ending1280x704."
+}

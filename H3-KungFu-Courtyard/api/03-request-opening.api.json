@@ -1,0 +1,613 @@
+{
+  "1": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+      "weight_dtype": "default"
+    },
+    "_meta": {
+      "title": "UNETLoader"
+    }
+  },
+  "2": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "_meta": {
+      "title": "CLIPLoader"
+    }
+  },
+  "3": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+    },
+    "_meta": {
+      "title": "VAELoader"
+    }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "_meta": {
+      "title": "VAELoader"
+    }
+  },
+  "5": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "hk-kungfu/courtyard-two-workmen.png"
+    },
+    "_meta": {
+      "title": "LoadImage"
+    }
+  },
+  "6": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "clip": [
+        "2",
+        0
+      ],
+      "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+      "strength_model": 1.0,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "7": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "6",
+        0
+      ],
+      "clip": [
+        "6",
+        1
+      ],
+      "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "8": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "7",
+        0
+      ],
+      "clip": [
+        "7",
+        1
+      ],
+      "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+      "strength_model": 0.75,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "9": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "8",
+        0
+      ],
+      "clip": [
+        "8",
+        1
+      ],
+      "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "10": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "9",
+        0
+      ],
+      "clip": [
+        "9",
+        1
+      ],
+      "lora_name": "H3_Combat_V2.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "11": {
+    "class_type": "LoraLoader",
+    "inputs": {
+      "model": [
+        "10",
+        0
+      ],
+      "clip": [
+        "10",
+        1
+      ],
+      "lora_name": "Motion_Repair.safetensors",
+      "strength_model": 0.3,
+      "strength_clip": 1.0
+    },
+    "_meta": {
+      "title": "LoraLoader"
+    }
+  },
+  "12": {
+    "class_type": "MiniMaxH3SigmaShift",
+    "inputs": {
+      "model": [
+        "11",
+        0
+      ],
+      "shift_video": 12.0,
+      "shift_audio": 3.0
+    },
+    "_meta": {
+      "title": "MiniMaxH3SigmaShift"
+    }
+  },
+  "13": {
+    "class_type": "H3MemoryOptimization",
+    "inputs": {
+      "model": [
+        "12",
+        0
+      ],
+      "fused_qkv": "auto",
+      "mlp_memory": "auto",
+      "chunk_rows": 4096,
+      "preserve_precision": true,
+      "precision_mode": "Preserve native",
+      "qkv_streaming_mode": "Auto",
+      "embedding_memory_mode": "Auto",
+      "kitchen_v_memory_mode": "Standard"
+    },
+    "_meta": {
+      "title": "H3MemoryOptimization"
+    }
+  },
+  "14": {
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "inputs": {
+      "clip": [
+        "11",
+        1
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "audio_vae": [
+        "4",
+        0
+      ],
+      "prompt": "{\"subject_definitions\": \"<Subject 1> is the original adult indigo man, slim angular face, shaggy dark hair, indigo rolled-sleeve cotton overshirt over an off-white vest, tan trousers and black cloth shoes. <Picture 2> supplies his exact facial identity and hair, not the studio background. <Subject 4> is the original mature burgundy man, angular broad cheekbones, slightly hooded eyes, strong nose, swept-back black hair and subtle moustache/stubble, burgundy short-sleeve shirt over a dark vest, charcoal trousers and black cloth shoes. <Picture 3> supplies his exact mature facial identity and hair, never younger or clean-featured. <Picture 1> supplies the two original men together, their full costumes and the old service courtyard with the green shutter, pipes, peeling plaster, wooden crates, drum, damp ground, warm upper-left tungsten cage lamp and cold rear fluorescent tube. Exactly two men. No new cast. Identity portraits are of these same two characters, not additional people. Their pose follows the event, not the reference guard pose.\", \"summary\": \"[reference generation] A brief serious request to spar, ending in the original approach. Preserve the exact original faces. One short Mandarin line from the indigo man. No new plot, no combat in the new request portion.\", \"retention_analysis\": \"Retain the exact two identities from <Picture 2> and <Picture 3>, including face shape, age, hairline and stubble. <Picture 1> controls full costume, courtyard and warm/cold practical lighting. Keep indigo left and burgundy right on the same south side of the axis. Portrait backdrops must not replace the courtyard. The separately connected 39-frame temporal guide is continuity footage, not a third character or a still photo. No extra people, no redesign, no new injuries, no text or subtitles. Natural 1980s live-action film texture, without glamour smoothing.\", \"detailed_description\": \"0-1.5 seconds: waist-height medium-wide two-shot in the courtyard from <Picture 1>. Indigo man screen left facing right; burgundy man screen right facing left, separated and standing upright, hands relaxed, no touching. Match their exact faces to <Picture 2> and <Picture 3>. The indigo man looks directly at the burgundy man and dips his chin respectfully. No hand salute, no palms together. 1.5-3 seconds: in the same stable two-shot the indigo man (S1), speaking Mandarin Chinese (Putonghua), says quietly, <d>[Chinese] 请指教。</d> The burgundy man listens with the original mature face, eyes fixed left, no smile. 3-4.958 seconds: the burgundy man gives one small nod and lowers his chin in acceptance. Both remain separated and prepare to step closer. No new gestures, punches or dramatic camera move. 4.958-6.583 seconds: follow the separately supplied 39-frame continuation guide, preserving the original two men beginning their careful approach with the same screen direction and courtyard distance. This final guide overlap will be replaced in editing by the original introduction. Stay in a natural wide two-shot; no portrait close-up, no new camera axis.\", \"overall_soundscape\": \"Quiet courtyard ventilation, natural breathing, cloth and shoe scuffs. One low restrained Mandarin male voice from indigo only. No punch impact during the request, no music.\", \"non_diegetic_music\": \"N/A\"}",
+      "width": 512,
+      "height": 288,
+      "length": 158,
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "38",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "39",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MiniMaxH3ReferenceToVideo"
+    }
+  },
+  "15": {
+    "class_type": "MiniMaxH3SemanticBridgeConfigT8",
+    "inputs": {
+      "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+      "enabled": true,
+      "alpha": 0.1,
+      "magnitude_match": "per_token",
+      "token_scope": "all_tokens",
+      "device": "auto",
+      "chunk_tokens": 256
+    },
+    "_meta": {
+      "title": "MiniMaxH3SemanticBridgeConfigT8"
+    }
+  },
+  "16": {
+    "class_type": "MiniMaxH3SemanticBridgeApplyT8",
+    "inputs": {
+      "conditioning": [
+        "32",
+        0
+      ],
+      "semantic_bridge": [
+        "15",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MiniMaxH3SemanticBridgeApplyT8"
+    }
+  },
+  "17": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "conditioning": [
+        "16",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "BasicGuider"
+    }
+  },
+  "18": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 2026120312
+    },
+    "_meta": {
+      "title": "RandomNoise"
+    }
+  },
+  "19": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "_meta": {
+      "title": "KSamplerSelect"
+    }
+  },
+  "20": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "scheduler": "simple",
+      "steps": 12,
+      "denoise": 1.0
+    },
+    "_meta": {
+      "title": "BasicScheduler"
+    }
+  },
+  "21": {
+    "class_type": "H3SigmaRefiner",
+    "inputs": {
+      "sigmas": [
+        "20",
+        0
+      ],
+      "extra_steps": 1,
+      "start_at_sigma": 0.2,
+      "end_at_sigma": 0.0,
+      "spacing": "cosine"
+    },
+    "_meta": {
+      "title": "H3SigmaRefiner"
+    }
+  },
+  "22": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "18",
+        0
+      ],
+      "guider": [
+        "17",
+        0
+      ],
+      "sampler": [
+        "19",
+        0
+      ],
+      "sigmas": [
+        "21",
+        0
+      ],
+      "latent_image": [
+        "14",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "SamplerCustomAdvanced"
+    }
+  },
+  "23": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "22",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "24": {
+    "class_type": "MinimaxH3LatentUpscaler3D",
+    "inputs": {
+      "latent": [
+        "23",
+        0
+      ],
+      "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+      "mode": "target dimensions",
+      "mode.width": 1024,
+      "mode.height": 576,
+      "align": 32,
+      "enable_temporal_chunking": true,
+      "force_unload": true,
+      "device": "cuda",
+      "precision": "bf16"
+    },
+    "_meta": {
+      "title": "MinimaxH3LatentUpscaler3D"
+    }
+  },
+  "25": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": [
+        "24",
+        0
+      ],
+      "audio_latent": [
+        "23",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "26": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "18",
+        0
+      ],
+      "guider": [
+        "35",
+        0
+      ],
+      "sampler": [
+        "19",
+        0
+      ],
+      "sigmas": [
+        "21",
+        0
+      ],
+      "latent_image": [
+        "25",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "SamplerCustomAdvanced"
+    }
+  },
+  "27": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "26",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "28": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "27",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAEDecode"
+    }
+  },
+  "29": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "27",
+        1
+      ],
+      "vae": [
+        "4",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAEDecodeAudio"
+    }
+  },
+  "30": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "28",
+        0
+      ],
+      "audio": [
+        "29",
+        0
+      ],
+      "fps": 24.0,
+      "bit_depth": "auto",
+      "color_space": "sRGB",
+      "codec": "none"
+    },
+    "_meta": {
+      "title": "CreateVideo"
+    }
+  },
+  "31": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "30",
+        0
+      ],
+      "filename_prefix": "hk-kungfu/03-request-opening",
+      "format": "auto",
+      "format.codec": "h264",
+      "format.codec.encoding": "auto"
+    },
+    "_meta": {
+      "title": "SaveVideo"
+    }
+  },
+  "38": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "hk-kungfu/indigo-portrait.png"
+    }
+  },
+  "39": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "hk-kungfu/burgundy-portrait.png"
+    }
+  },
+  "36": {
+    "class_type": "LoadVideo",
+    "inputs": {
+      "file": "hk-kungfu/opening-head39.mp4"
+    }
+  },
+  "37": {
+    "class_type": "GetVideoComponents",
+    "inputs": {
+      "video": [
+        "36",
+        0
+      ]
+    }
+  },
+  "32": {
+    "class_type": "MiniMaxH3AddGuide",
+    "inputs": {
+      "positive": [
+        "14",
+        0
+      ],
+      "latent": [
+        "14",
+        1
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "image": [
+        "37",
+        0
+      ],
+      "frame_idx": 119
+    }
+  },
+  "33": {
+    "class_type": "MiniMaxH3AddGuide",
+    "inputs": {
+      "positive": [
+        "14",
+        0
+      ],
+      "latent": [
+        "25",
+        0
+      ],
+      "vae": [
+        "3",
+        0
+      ],
+      "image": [
+        "37",
+        0
+      ],
+      "frame_idx": 119
+    }
+  },
+  "34": {
+    "class_type": "MiniMaxH3SemanticBridgeApplyT8",
+    "inputs": {
+      "conditioning": [
+        "33",
+        0
+      ],
+      "semantic_bridge": [
+        "15",
+        0
+      ]
+    }
+  },
+  "35": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "13",
+        0
+      ],
+      "conditioning": [
+        "34",
+        0
+      ]
+    }
+  }
+}

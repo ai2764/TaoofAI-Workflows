@@ -1,0 +1,1036 @@
+[
+  {
+    "name": "01-first-clip",
+    "role": "Original 192-frame introduction / first clip",
+    "source": "h3-film-types/hk-hard-bridge-1982/h3-fight-intro-v3/workflow.api.json",
+    "source_sha256": "dffd92c222af19fc662c98265523e47ae3bd83834fe989838cb4e6dac2548b99",
+    "source_execution_status": "success",
+    "nodes": 31,
+    "links": 46,
+    "input_replacements": [
+      [
+        "5",
+        "image",
+        "hk1982-reference-v1.png",
+        "hk-kungfu/courtyard-two-workmen.png"
+      ]
+    ],
+    "settings": {
+      "1": {
+        "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+        "weight_dtype": "default"
+      },
+      "2": {
+        "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "minimax",
+        "device": "default"
+      },
+      "3": {
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      },
+      "4": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      },
+      "6": {
+        "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+        "strength_model": 1.0,
+        "strength_clip": 1.0
+      },
+      "7": {
+        "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "8": {
+        "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+        "strength_model": 0.75,
+        "strength_clip": 1.0
+      },
+      "9": {
+        "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "10": {
+        "lora_name": "H3_Combat_V2.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "11": {
+        "lora_name": "Motion_Repair.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "12": {
+        "shift_video": 12.0,
+        "shift_audio": 3.0
+      },
+      "13": {
+        "fused_qkv": "auto",
+        "mlp_memory": "auto",
+        "chunk_rows": 4096,
+        "preserve_precision": true,
+        "precision_mode": "Preserve native",
+        "qkv_streaming_mode": "Auto",
+        "embedding_memory_mode": "Auto",
+        "kitchen_v_memory_mode": "Standard"
+      },
+      "14": {
+        "width": 512,
+        "height": 288,
+        "length": 192,
+        "ref_image_size": "match"
+      },
+      "15": {
+        "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+        "enabled": true,
+        "alpha": 0.1,
+        "magnitude_match": "per_token",
+        "token_scope": "all_tokens",
+        "device": "auto",
+        "chunk_tokens": 256
+      },
+      "16": {},
+      "17": {},
+      "18": {
+        "noise_seed": 2026120301
+      },
+      "19": {
+        "sampler_name": "euler"
+      },
+      "20": {
+        "scheduler": "simple",
+        "steps": 12,
+        "denoise": 1.0
+      },
+      "21": {
+        "extra_steps": 1,
+        "start_at_sigma": 0.2,
+        "end_at_sigma": 0.0,
+        "spacing": "cosine"
+      },
+      "22": {},
+      "23": {},
+      "24": {
+        "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+        "mode": "target dimensions",
+        "mode.width": 1024,
+        "mode.height": 576,
+        "align": 32,
+        "enable_temporal_chunking": true,
+        "force_unload": true,
+        "device": "cuda",
+        "precision": "bf16"
+      },
+      "25": {},
+      "26": {},
+      "27": {},
+      "28": {},
+      "29": {},
+      "30": {
+        "fps": 24.0,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "codec": "none"
+      },
+      "31": {
+        "filename_prefix": "hk-kungfu/01-first-clip",
+        "format": "auto",
+        "format.codec": "h264",
+        "format.codec.encoding": "auto"
+      }
+    },
+    "reference_slots": {
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ]
+    }
+  },
+  {
+    "name": "02-original-action",
+    "role": "Original approved 243-frame core; independent generation, editorial cut",
+    "source": "h3-film-types/hk-hard-bridge-1982/h3-fight-v2/workflow.api.json",
+    "source_sha256": "04db83cd24c52b3772d1ffcee80699fcdcbcf2a90611853729686158684ed36b",
+    "source_execution_status": "success",
+    "nodes": 31,
+    "links": 46,
+    "input_replacements": [
+      [
+        "5",
+        "image",
+        "hk1982-reference-v1.png",
+        "hk-kungfu/courtyard-two-workmen.png"
+      ]
+    ],
+    "settings": {
+      "1": {
+        "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+        "weight_dtype": "default"
+      },
+      "2": {
+        "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "minimax",
+        "device": "default"
+      },
+      "3": {
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      },
+      "4": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      },
+      "6": {
+        "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+        "strength_model": 1.0,
+        "strength_clip": 1.0
+      },
+      "7": {
+        "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "8": {
+        "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+        "strength_model": 0.75,
+        "strength_clip": 1.0
+      },
+      "9": {
+        "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "10": {
+        "lora_name": "H3_Combat_V2.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "11": {
+        "lora_name": "Motion_Repair.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "12": {
+        "shift_video": 12.0,
+        "shift_audio": 3.0
+      },
+      "13": {
+        "fused_qkv": "auto",
+        "mlp_memory": "auto",
+        "chunk_rows": 4096,
+        "preserve_precision": true,
+        "precision_mode": "Preserve native",
+        "qkv_streaming_mode": "Auto",
+        "embedding_memory_mode": "Auto",
+        "kitchen_v_memory_mode": "Standard"
+      },
+      "14": {
+        "width": 512,
+        "height": 288,
+        "length": 243,
+        "ref_image_size": "match"
+      },
+      "15": {
+        "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+        "enabled": true,
+        "alpha": 0.1,
+        "magnitude_match": "per_token",
+        "token_scope": "all_tokens",
+        "device": "auto",
+        "chunk_tokens": 256
+      },
+      "16": {},
+      "17": {},
+      "18": {
+        "noise_seed": 2026120301
+      },
+      "19": {
+        "sampler_name": "euler"
+      },
+      "20": {
+        "scheduler": "simple",
+        "steps": 12,
+        "denoise": 1.0
+      },
+      "21": {
+        "extra_steps": 1,
+        "start_at_sigma": 0.2,
+        "end_at_sigma": 0.0,
+        "spacing": "cosine"
+      },
+      "22": {},
+      "23": {},
+      "24": {
+        "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+        "mode": "target dimensions",
+        "mode.width": 1024,
+        "mode.height": 576,
+        "align": 32,
+        "enable_temporal_chunking": true,
+        "force_unload": true,
+        "device": "cuda",
+        "precision": "bf16"
+      },
+      "25": {},
+      "26": {},
+      "27": {},
+      "28": {},
+      "29": {},
+      "30": {
+        "fps": 24.0,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "codec": "none"
+      },
+      "31": {
+        "filename_prefix": "hk-kungfu/02-original-action",
+        "format": "auto",
+        "format.codec": "h264",
+        "format.codec.encoding": "auto"
+      }
+    },
+    "reference_slots": {
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ]
+    }
+  },
+  {
+    "name": "03-request-opening",
+    "role": "Request before intro; suffix39 guide at119, retain [0,119)",
+    "source": "hk-kungfu-tech-share-20261203/film/v2/opening-b/workflow.api.json",
+    "source_sha256": "f139b0d5bc28645e03f15fbe6978641580b925b78f6ddb0ec5c0daa962e0c6ee",
+    "source_execution_status": "success",
+    "nodes": 39,
+    "links": 61,
+    "input_replacements": [
+      [
+        "5",
+        "image",
+        "hk1982-reference-v1.png",
+        "hk-kungfu/courtyard-two-workmen.png"
+      ],
+      [
+        "38",
+        "image",
+        "hkfilmv2-indigo-identity.png",
+        "hk-kungfu/indigo-portrait.png"
+      ],
+      [
+        "39",
+        "image",
+        "hkfilmv2-burgundy-identity.png",
+        "hk-kungfu/burgundy-portrait.png"
+      ],
+      [
+        "36",
+        "file",
+        "hkfilmv2-opening_context-39frames.mp4",
+        "hk-kungfu/opening-head39.mp4"
+      ]
+    ],
+    "settings": {
+      "1": {
+        "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+        "weight_dtype": "default"
+      },
+      "2": {
+        "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "minimax",
+        "device": "default"
+      },
+      "3": {
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      },
+      "4": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      },
+      "6": {
+        "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+        "strength_model": 1.0,
+        "strength_clip": 1.0
+      },
+      "7": {
+        "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "8": {
+        "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+        "strength_model": 0.75,
+        "strength_clip": 1.0
+      },
+      "9": {
+        "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "10": {
+        "lora_name": "H3_Combat_V2.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "11": {
+        "lora_name": "Motion_Repair.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "12": {
+        "shift_video": 12.0,
+        "shift_audio": 3.0
+      },
+      "13": {
+        "fused_qkv": "auto",
+        "mlp_memory": "auto",
+        "chunk_rows": 4096,
+        "preserve_precision": true,
+        "precision_mode": "Preserve native",
+        "qkv_streaming_mode": "Auto",
+        "embedding_memory_mode": "Auto",
+        "kitchen_v_memory_mode": "Standard"
+      },
+      "14": {
+        "width": 512,
+        "height": 288,
+        "length": 158,
+        "ref_image_size": "match"
+      },
+      "15": {
+        "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+        "enabled": true,
+        "alpha": 0.1,
+        "magnitude_match": "per_token",
+        "token_scope": "all_tokens",
+        "device": "auto",
+        "chunk_tokens": 256
+      },
+      "16": {},
+      "17": {},
+      "18": {
+        "noise_seed": 2026120312
+      },
+      "19": {
+        "sampler_name": "euler"
+      },
+      "20": {
+        "scheduler": "simple",
+        "steps": 12,
+        "denoise": 1.0
+      },
+      "21": {
+        "extra_steps": 1,
+        "start_at_sigma": 0.2,
+        "end_at_sigma": 0.0,
+        "spacing": "cosine"
+      },
+      "22": {},
+      "23": {},
+      "24": {
+        "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+        "mode": "target dimensions",
+        "mode.width": 1024,
+        "mode.height": 576,
+        "align": 32,
+        "enable_temporal_chunking": true,
+        "force_unload": true,
+        "device": "cuda",
+        "precision": "bf16"
+      },
+      "25": {},
+      "26": {},
+      "27": {},
+      "28": {},
+      "29": {},
+      "30": {
+        "fps": 24.0,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "codec": "none"
+      },
+      "31": {
+        "filename_prefix": "hk-kungfu/03-request-opening",
+        "format": "auto",
+        "format.codec": "h264",
+        "format.codec.encoding": "auto"
+      },
+      "37": {},
+      "32": {
+        "frame_idx": 119
+      },
+      "33": {
+        "frame_idx": 119
+      },
+      "34": {},
+      "35": {}
+    },
+    "reference_slots": {
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "38",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "39",
+        0
+      ]
+    }
+  },
+  {
+    "name": "04-continuation-main",
+    "role": "Actual22 dual-branch continuation; retain [22,243)",
+    "source": "hk-kungfu-tech-share-20261203/film/v34-continuity-repair/main-a/workflow.api.json",
+    "source_sha256": "78a0a1f6c635d719bb642455ea5013f1cb05dd13d218944c187f881132c0c4e6",
+    "source_execution_status": "success",
+    "nodes": 39,
+    "links": 61,
+    "input_replacements": [
+      [
+        "5",
+        "image",
+        "v5long-v33-indigo-grey-turnaround.png",
+        "hk-kungfu/indigo-turnaround.png"
+      ],
+      [
+        "39",
+        "image",
+        "v5long-v33-burgundy-grey-turnaround.png",
+        "hk-kungfu/burgundy-turnaround.png"
+      ],
+      [
+        "40",
+        "image",
+        "v5long-v33-empty-original-yard.png",
+        "hk-kungfu/empty-yard.png"
+      ],
+      [
+        "50",
+        "file",
+        "v5long-source-tail22 (17).mp4",
+        "hk-kungfu/main-tail22.mp4"
+      ]
+    ],
+    "settings": {
+      "1": {
+        "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+        "weight_dtype": "default"
+      },
+      "2": {
+        "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "minimax",
+        "device": "default"
+      },
+      "3": {
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      },
+      "4": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      },
+      "6": {
+        "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+        "strength_model": 1.0,
+        "strength_clip": 1.0
+      },
+      "7": {
+        "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "8": {
+        "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+        "strength_model": 0.75,
+        "strength_clip": 1.0
+      },
+      "9": {
+        "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "10": {
+        "lora_name": "H3_Combat_V2.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "11": {
+        "lora_name": "Motion_Repair.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "12": {
+        "shift_video": 12.0,
+        "shift_audio": 3.0
+      },
+      "13": {
+        "fused_qkv": "auto",
+        "mlp_memory": "auto",
+        "chunk_rows": 4096,
+        "preserve_precision": true,
+        "precision_mode": "Preserve native",
+        "qkv_streaming_mode": "Auto",
+        "embedding_memory_mode": "Auto",
+        "kitchen_v_memory_mode": "Standard"
+      },
+      "14": {
+        "width": 512,
+        "height": 288,
+        "length": 243,
+        "ref_image_size": "match"
+      },
+      "15": {
+        "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+        "enabled": true,
+        "alpha": 0.1,
+        "magnitude_match": "per_token",
+        "token_scope": "all_tokens",
+        "device": "auto",
+        "chunk_tokens": 256
+      },
+      "16": {},
+      "17": {},
+      "18": {
+        "noise_seed": 2026120301
+      },
+      "19": {
+        "sampler_name": "euler"
+      },
+      "20": {
+        "scheduler": "simple",
+        "steps": 12,
+        "denoise": 1.0
+      },
+      "21": {
+        "extra_steps": 1,
+        "start_at_sigma": 0.2,
+        "end_at_sigma": 0.0,
+        "spacing": "cosine"
+      },
+      "22": {},
+      "23": {},
+      "24": {
+        "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+        "mode": "target dimensions",
+        "mode.width": 1280,
+        "mode.height": 704,
+        "align": 32,
+        "enable_temporal_chunking": true,
+        "force_unload": true,
+        "device": "cuda",
+        "precision": "bf16"
+      },
+      "25": {},
+      "26": {},
+      "27": {},
+      "28": {},
+      "29": {},
+      "30": {
+        "fps": 24.0,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "codec": "none"
+      },
+      "31": {
+        "filename_prefix": "hk-kungfu/04-continuation-main",
+        "format": "auto",
+        "format.codec": "h264",
+        "format.codec.encoding": "auto"
+      },
+      "51": {},
+      "52": {
+        "frame_idx": 0
+      },
+      "53": {
+        "frame_idx": 0
+      },
+      "54": {},
+      "55": {}
+    },
+    "reference_slots": {
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "39",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "40",
+        0
+      ]
+    }
+  },
+  {
+    "name": "05-continuation-ending",
+    "role": "Actual22 dual-branch ending; retain [22,158)",
+    "source": "hk-kungfu-tech-share-20261203/film/v34-continuity-repair/ending-a/workflow.api.json",
+    "source_sha256": "c3269da7d1a827e9c587eb53aa069432cf2250f078517049ba2907bdd602ed93",
+    "source_execution_status": "success",
+    "nodes": 39,
+    "links": 61,
+    "input_replacements": [
+      [
+        "5",
+        "image",
+        "v5long-v33-indigo-grey-turnaround.png",
+        "hk-kungfu/indigo-turnaround.png"
+      ],
+      [
+        "39",
+        "image",
+        "v5long-v33-burgundy-grey-turnaround.png",
+        "hk-kungfu/burgundy-turnaround.png"
+      ],
+      [
+        "40",
+        "image",
+        "v5long-v33-empty-original-yard.png",
+        "hk-kungfu/empty-yard.png"
+      ],
+      [
+        "50",
+        "file",
+        "v5long-source-tail22 (19).mp4",
+        "hk-kungfu/ending-tail22.mp4"
+      ]
+    ],
+    "settings": {
+      "1": {
+        "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+        "weight_dtype": "default"
+      },
+      "2": {
+        "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "minimax",
+        "device": "default"
+      },
+      "3": {
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      },
+      "4": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      },
+      "6": {
+        "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+        "strength_model": 1.0,
+        "strength_clip": 1.0
+      },
+      "7": {
+        "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "8": {
+        "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+        "strength_model": 0.75,
+        "strength_clip": 1.0
+      },
+      "9": {
+        "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "10": {
+        "lora_name": "H3_Combat_V2.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "11": {
+        "lora_name": "Motion_Repair.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "12": {
+        "shift_video": 12.0,
+        "shift_audio": 3.0
+      },
+      "13": {
+        "fused_qkv": "auto",
+        "mlp_memory": "auto",
+        "chunk_rows": 4096,
+        "preserve_precision": true,
+        "precision_mode": "Preserve native",
+        "qkv_streaming_mode": "Auto",
+        "embedding_memory_mode": "Auto",
+        "kitchen_v_memory_mode": "Standard"
+      },
+      "14": {
+        "width": 512,
+        "height": 288,
+        "length": 158,
+        "ref_image_size": "match"
+      },
+      "15": {
+        "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+        "enabled": true,
+        "alpha": 0.1,
+        "magnitude_match": "per_token",
+        "token_scope": "all_tokens",
+        "device": "auto",
+        "chunk_tokens": 256
+      },
+      "16": {},
+      "17": {},
+      "18": {
+        "noise_seed": 2026120301
+      },
+      "19": {
+        "sampler_name": "euler"
+      },
+      "20": {
+        "scheduler": "simple",
+        "steps": 12,
+        "denoise": 1.0
+      },
+      "21": {
+        "extra_steps": 1,
+        "start_at_sigma": 0.2,
+        "end_at_sigma": 0.0,
+        "spacing": "cosine"
+      },
+      "22": {},
+      "23": {},
+      "24": {
+        "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+        "mode": "target dimensions",
+        "mode.width": 1280,
+        "mode.height": 704,
+        "align": 32,
+        "enable_temporal_chunking": true,
+        "force_unload": true,
+        "device": "cuda",
+        "precision": "bf16"
+      },
+      "25": {},
+      "26": {},
+      "27": {},
+      "28": {},
+      "29": {},
+      "30": {
+        "fps": 24.0,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "codec": "none"
+      },
+      "31": {
+        "filename_prefix": "hk-kungfu/05-continuation-ending",
+        "format": "auto",
+        "format.codec": "h264",
+        "format.codec.encoding": "auto"
+      },
+      "51": {},
+      "52": {
+        "frame_idx": 0
+      },
+      "53": {
+        "frame_idx": 0
+      },
+      "54": {},
+      "55": {}
+    },
+    "reference_slots": {
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "39",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "40",
+        0
+      ]
+    }
+  },
+  {
+    "name": "06-episode-source",
+    "role": "Teaching production source:39 nodes/61 links/7 stages; not final v34 prompt",
+    "source": "hk-kungfu-tech-share-20261203/technical-sharing/episode-v30-dynamic-graph/workflow-source.api.json",
+    "source_sha256": "cc8a760005655a88e5b8bf63c54b07d36e470a8d83ed2bc1e7fe2440ff30ffa6",
+    "source_execution_status": null,
+    "nodes": 39,
+    "links": 61,
+    "input_replacements": [
+      [
+        "5",
+        "image",
+        "v16-indigo-grey-turnaround.png",
+        "hk-kungfu/indigo-turnaround.png"
+      ],
+      [
+        "39",
+        "image",
+        "v16-burgundy-grey-turnaround.png",
+        "hk-kungfu/burgundy-turnaround.png"
+      ],
+      [
+        "40",
+        "image",
+        "v16-empty-original-yard.png",
+        "hk-kungfu/empty-yard.png"
+      ],
+      [
+        "36",
+        "file",
+        "v5long-source-tail22 (14).mp4",
+        "hk-kungfu/episode-source-tail22.mp4"
+      ]
+    ],
+    "settings": {
+      "1": {
+        "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+        "weight_dtype": "default"
+      },
+      "2": {
+        "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "minimax",
+        "device": "default"
+      },
+      "3": {
+        "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      },
+      "4": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      },
+      "6": {
+        "lora_name": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors",
+        "strength_model": 1.0,
+        "strength_clip": 1.0
+      },
+      "7": {
+        "lora_name": "wushu_spatial_physics_clean_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "8": {
+        "lora_name": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors",
+        "strength_model": 0.75,
+        "strength_clip": 1.0
+      },
+      "9": {
+        "lora_name": "camera_motion_h3_lora_v1_3000_pruned.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "10": {
+        "lora_name": "H3_Combat_V2.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "11": {
+        "lora_name": "Motion_Repair.safetensors",
+        "strength_model": 0.3,
+        "strength_clip": 1.0
+      },
+      "12": {
+        "shift_video": 12.0,
+        "shift_audio": 3.0
+      },
+      "13": {
+        "fused_qkv": "auto",
+        "mlp_memory": "auto",
+        "chunk_rows": 4096,
+        "preserve_precision": true,
+        "precision_mode": "Preserve native",
+        "qkv_streaming_mode": "Auto",
+        "embedding_memory_mode": "Auto",
+        "kitchen_v_memory_mode": "Standard"
+      },
+      "14": {
+        "width": 512,
+        "height": 288,
+        "length": 192,
+        "ref_image_size": "match"
+      },
+      "15": {
+        "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+        "enabled": true,
+        "alpha": 0.1,
+        "magnitude_match": "per_token",
+        "token_scope": "all_tokens",
+        "device": "auto",
+        "chunk_tokens": 256
+      },
+      "16": {},
+      "17": {},
+      "18": {
+        "noise_seed": 202612052103
+      },
+      "19": {
+        "sampler_name": "euler"
+      },
+      "20": {
+        "scheduler": "simple",
+        "steps": 12,
+        "denoise": 1.0
+      },
+      "21": {
+        "extra_steps": 1,
+        "start_at_sigma": 0.2,
+        "end_at_sigma": 0.0,
+        "spacing": "cosine"
+      },
+      "22": {},
+      "23": {},
+      "24": {
+        "model_name": "minimax_h3_latent_upscaler_3d_fp16.safetensors",
+        "mode": "target dimensions",
+        "mode.width": 1280,
+        "mode.height": 704,
+        "align": 32,
+        "enable_temporal_chunking": true,
+        "force_unload": true,
+        "device": "cuda",
+        "precision": "bf16"
+      },
+      "25": {},
+      "26": {},
+      "27": {},
+      "28": {},
+      "29": {},
+      "30": {
+        "fps": 24.0,
+        "bit_depth": "auto",
+        "color_space": "sRGB",
+        "codec": "none"
+      },
+      "31": {
+        "filename_prefix": "hk-kungfu/06-episode-source",
+        "format": "auto",
+        "format.codec": "h264",
+        "format.codec.encoding": "auto"
+      },
+      "37": {},
+      "32": {
+        "frame_idx": 0
+      },
+      "33": {
+        "frame_idx": 0
+      },
+      "34": {},
+      "35": {}
+    },
+    "reference_slots": {
+      "ref_image_size": "match",
+      "ref_images.ref_image_0": [
+        "5",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "39",
+        0
+      ],
+      "ref_images.ref_image_2": [
+        "40",
+        0
+      ]
+    }
+  }
+]

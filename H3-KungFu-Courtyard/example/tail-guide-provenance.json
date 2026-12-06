@@ -1,0 +1,26 @@
+{
+  "main": {
+    "source": "outputs/v2-prefix.mp4",
+    "in_frame": 532,
+    "out_frame": 554,
+    "input": "inputs/main-tail22.mp4",
+    "audio": false
+  },
+  "ending": {
+    "source": "outputs/main-a.mp4",
+    "in_frame": 221,
+    "out_frame": 243,
+    "input": "inputs/ending-tail22.mp4",
+    "audio": false
+  },
+  "opening_suffix": {
+    "source": "outputs/original-intro.mp4",
+    "in_frame": 0,
+    "out_frame": 39,
+    "guide_frame_idx": 119,
+    "input": "inputs/opening-head39.mp4",
+    "audio": false
+  },
+  "ffmpeg": "ffmpeg -i SOURCE -vf \"trim=start_frame=START:end_frame=END,setpts=PTS-STARTPTS\" -an -c:v libx264 -crf 0 -pix_fmt yuv420p OUTPUT.mp4",
+  "boundary_note": "Frame ranges half-open. Rebuild ending guide from your newly selected main, not a stale sample. AddGuide conditions, does not copy pixels. Remove overlap only after visual seam review."
+}

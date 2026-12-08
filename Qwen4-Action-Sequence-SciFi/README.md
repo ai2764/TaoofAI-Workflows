@@ -1,6 +1,6 @@
 # Qwen4 action-sequence sci-fi example
 
-[Download the complete example ZIP](download.zip)
+[Download the revised two-pass workflow and continuation example](download-v6.zip) · [Original example ZIP](download.zip)
 
 This is the connected Tao/Mia example demonstrated in the local-model video. The user brief is only **Two people get into a fight.** Qwen proposes the role-labelled action sequence; the saved proposal and six-section prompt are included.
 

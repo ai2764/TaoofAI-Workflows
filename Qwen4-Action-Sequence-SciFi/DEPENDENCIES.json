@@ -1,0 +1,81 @@
+{
+  "node_classes": [
+    "BasicGuider",
+    "BasicScheduler",
+    "CLIPLoader",
+    "CreateVideo",
+    "H3MemoryOptimization",
+    "H3SigmaRefiner",
+    "KSamplerSelect",
+    "LTXVConcatAVLatent",
+    "LTXVSeparateAVLatent",
+    "LoraLoader",
+    "MiniMaxH3ReferenceToVideo",
+    "MiniMaxH3SemanticBridgeApplyT8",
+    "MiniMaxH3SemanticBridgeConfigT8",
+    "MiniMaxH3SigmaShift",
+    "MinimaxH3LatentUpscaler3D",
+    "RandomNoise",
+    "SamplerCustomAdvanced",
+    "SaveVideo",
+    "ShotWorkspace",
+    "ShotWorkspaceInterface",
+    "UNETLoader",
+    "VAEDecode",
+    "VAEDecodeAudio",
+    "VAELoader"
+  ],
+  "model_files": [
+    {
+      "node": "UNETLoader",
+      "input": "unet_name",
+      "filename": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors"
+    },
+    {
+      "node": "CLIPLoader",
+      "input": "clip_name",
+      "filename": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors"
+    },
+    {
+      "node": "VAELoader",
+      "input": "vae_name",
+      "filename": "minimax_h3_video_vae_fp16.safetensors"
+    },
+    {
+      "node": "VAELoader",
+      "input": "vae_name",
+      "filename": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    {
+      "node": "LoraLoader",
+      "input": "lora_name",
+      "filename": "lightx2v_hybrid-4to8step-Turbo_r48_DasiwaREF2VAHybridV1_curveproj1025_compat_v001-T8.safetensors"
+    },
+    {
+      "node": "LoraLoader",
+      "input": "lora_name",
+      "filename": "wushu_spatial_physics_clean_3000_pruned.safetensors"
+    },
+    {
+      "node": "LoraLoader",
+      "input": "lora_name",
+      "filename": "wushu_action_v7_fl2va_aitoolkit_adaln_full-int8convrot_bf16te_2000step.safetensors"
+    },
+    {
+      "node": "LoraLoader",
+      "input": "lora_name",
+      "filename": "camera_motion_h3_lora_v1_3000_pruned.safetensors"
+    },
+    {
+      "node": "LoraLoader",
+      "input": "lora_name",
+      "filename": "H3_Combat_V2.safetensors"
+    },
+    {
+      "node": "LoraLoader",
+      "input": "lora_name",
+      "filename": "Motion_Repair.safetensors"
+    }
+  ],
+  "sampling": "See exact API nodes; model files are not bundled"
+}

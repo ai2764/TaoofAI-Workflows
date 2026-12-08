@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "tao",
+      "name": "Tao",
+      "image": "shot-v5-scifi/tao-scifi-costume.png",
+      "description": "One adult male figure, full body visible from head to toe, standing front-facing in a relaxed upright pose with arms hanging naturally at his sides. He has medium-length tousled dark brown to black hair, a dark mustache, and a pointed goatee. He wears round dark-lensed sunglasses that obscure his eyes. He is dressed in a form-fitting charcoal-gray flexible tactical suit with a high collar and a central front zipper. The suit features dark crimson rigid armor plating on both shoulders, angular crimson panels on the upper chest, and crimson-accented forearm guards. Thin red piping details run along the outer seams of the sleeves and legs. Articulated dark gray knee pads are visible on the legs. A black utility belt with a rectangular metallic buckle is worn at the waist. He wears black lace-up combat boots reaching mid-calf. The background is a plain, uniform light gray studio backdrop with no environmental details.",
+      "analysis_content_sha256": "ec21405c10e014dcae1dd18c7129b83f0c624c5cece3ae77b32fe662081315cb"
+    },
+    {
+      "id": "mia",
+      "name": "Mia",
+      "image": "shot-v5-scifi/mia-scifi-costume.png",
+      "description": "One adult woman, Mia, with wavy dark hair, charcoal flexible tactical suit with deep blue armor and black boots. Identity and wardrobe only; neutral studio background is not the film location."
+    },
+    {
+      "id": "hangar",
+      "name": "Orbital hangar",
+      "image": "shot-v5-scifi/empty-orbital-hangar.png",
+      "description": "Empty orbital industrial hangar with broad steel floor, structural ribs, cyan and amber practical lights, and a window showing a planet. Environment only; no people."
+    }
+  ],
+  "shots": [
+    {
+      "id": "tao-mia-scifi",
+      "title": "Tao and Mia — sci-fi fight",
+      "brief": "Two people get into a fight.",
+      "authoring_mode": "action_sequence",
+      "action_plan_required": true,
+      "duration_s": 8,
+      "width": 1280,
+      "height": 704,
+      "refs": [
+        {
+          "asset_id": "tao",
+          "role": "identity",
+          "notes": "One adult man, Tao, with tousled dark hair, round dark glasses, mustache and goatee. Charcoal flexible tactical suit with dark crimson armor and black boots. Identity and wardrobe only; neutral studio background is not the film location."
+        },
+        {
+          "asset_id": "mia",
+          "role": "identity",
+          "notes": "One adult woman, Mia, with wavy dark hair, charcoal flexible tactical suit with deep blue armor and black boots. Identity and wardrobe only; neutral studio background is not the film location."
+        },
+        {
+          "asset_id": "hangar",
+          "role": "scene",
+          "notes": "Empty orbital industrial hangar with broad steel floor, structural ribs, cyan and amber practical lights, and a window showing a planet. Environment only; no people."
+        }
+      ],
+      "continuity": {
+        "mode": "off"
+      },
+      "description_drafts": {
+        "shot_description": {
+          "brief": "",
+          "refine_request": ""
+        }
+      },
+      "refine_request": "",
+      "action_plan": {
+        "starting_state": "Tao and Mia stand facing each other in a ready stance on the broad steel floor of the orbital hangar, cyan and amber practical lights casting hard shadows across the structural ribs. Both wear their charcoal tactical suits—Tao's crimson armor catching the light, Mia's deep blue plates equally visible. Neither has struck yet.",
+        "beats": [
+          "Tao: Steps forward with his lead foot and throws a straight right punch aimed at Mia's head.",
+          "Mia: Leans her torso back to let the punch pass above her, then pivots on her back foot and drives a straight right punch into Tao's exposed ribs.",
+          "Tao: Absorbs the body shot, grunts, and grabs Mia's punching forearm with his left hand to halt the follow-up.",
+          "Mia: Drops her weight and elbows upward into Tao's trapped arm, breaking his grip and creating distance.",
+          "Tao: Uses the momentum of the broken grip to spin into a wide roundhouse kick aimed at Mia's shoulder height.",
+          "Mia: Blocks the roundhouse with a raised forearm, stumbles one step back under the impact but stays on her feet.",
+          "Tao: Lands his kicking foot and immediately follows with a lunging front kick, closing the gap again.",
+          "Mia: Parries the front kick aside with her left forearm and counters with a short hook punch to Tao's jaw."
+        ],
+        "ending_state": "Both fighters are reset at mid-range, breathing hard, fists raised—Tao's jaw turned slightly from the hook, Mia's blocked forearm still elevated. The hangar lights glint off their armor as they circle each other again."
+      },
+      "dialogue": "",
+      "action_plan_basis": {
+        "title": "Tao and Mia — sci-fi fight",
+        "brief": "Two people get into a fight.",
+        "duration_s": 8,
+        "width": 1280,
+        "height": 704,
+        "references": [
+          {
+            "picture_index": 1,
+            "asset_id": "tao",
+            "name": "Tao",
+            "image": "shot-v5-scifi/tao-scifi-costume.png",
+            "description": "One adult male figure, full body visible from head to toe, standing front-facing in a relaxed upright pose with arms hanging naturally at his sides. He has medium-length tousled dark brown to black hair, a dark mustache, and a pointed goatee. He wears round dark-lensed sunglasses that obscure his eyes. He is dressed in a form-fitting charcoal-gray flexible tactical suit with a high collar and a central front zipper. The suit features dark crimson rigid armor plating on both shoulders, angular crimson panels on the upper chest, and crimson-accented forearm guards. Thin red piping details run along the outer seams of the sleeves and legs. Articulated dark gray knee pads are visible on the legs. A black utility belt with a rectangular metallic buckle is worn at the waist. He wears black lace-up combat boots reaching mid-calf. The background is a plain, uniform light gray studio backdrop with no environmental details.",
+            "role": "identity",
+            "binding_notes": "One adult man, Tao, with tousled dark hair, round dark glasses, mustache and goatee. Charcoal flexible tactical suit with dark crimson armor and black boots. Identity and wardrobe only; neutral studio background is not the film location."
+          },
+          {
+            "picture_index": 2,
+            "asset_id": "mia",
+            "name": "Mia",
+            "image": "shot-v5-scifi/mia-scifi-costume.png",
+            "description": "One adult woman, Mia, with wavy dark hair, charcoal flexible tactical suit with deep blue armor and black boots. Identity and wardrobe only; neutral studio background is not the film location.",
+            "role": "identity",
+            "binding_notes": "One adult woman, Mia, with wavy dark hair, charcoal flexible tactical suit with deep blue armor and black boots. Identity and wardrobe only; neutral studio background is not the film location."
+          },
+          {
+            "picture_index": 3,
+            "asset_id": "hangar",
+            "name": "Orbital hangar",
+            "image": "shot-v5-scifi/empty-orbital-hangar.png",
+            "description": "Empty orbital industrial hangar with broad steel floor, structural ribs, cyan and amber practical lights, and a window showing a planet. Environment only; no people.",
+            "role": "scene",
+            "binding_notes": "Empty orbital industrial hangar with broad steel floor, structural ribs, cyan and amber practical lights, and a window showing a planet. Environment only; no people."
+          }
+        ],
+        "continuity": {
+          "mode": "off"
+        },
+        "authoring_mode": "action_sequence",
+        "action_plan": {
+          "starting_state": "Tao and Mia stand facing each other in a ready stance on the broad steel floor of the orbital hangar, cyan and amber practical lights casting hard shadows across the structural ribs. Both wear their charcoal tactical suits—Tao's crimson armor catching the light, Mia's deep blue plates equally visible. Neither has struck yet.",
+          "beats": [
+            "Tao: Steps forward with his lead foot and throws a straight right punch aimed at Mia's head.",
+            "Mia: Leans her torso back to let the punch pass above her, then pivots on her back foot and drives a straight right punch into Tao's exposed ribs.",
+            "Tao: Absorbs the body shot, grunts, and grabs Mia's punching forearm with his left hand to halt the follow-up.",
+            "Mia: Drops her weight and elbows upward into Tao's trapped arm, breaking his grip and creating distance.",
+            "Tao: Uses the momentum of the broken grip to spin into a wide roundhouse kick aimed at Mia's shoulder height.",
+            "Mia: Blocks the roundhouse with a raised forearm, stumbles one step back under the impact but stays on her feet.",
+            "Tao: Lands his kicking foot and immediately follows with a lunging front kick, closing the gap again.",
+            "Mia: Parries the front kick aside with her left forearm and counters with a short hook punch to Tao's jaw."
+          ],
+          "ending_state": "Both fighters are reset at mid-range, breathing hard, fists raised—Tao's jaw turned slightly from the hook, Mia's blocked forearm still elevated. The hangar lights glint off their armor as they circle each other again."
+        }
+      },
+      "prompt_sections": {
+        "subject_definitions": "<Picture 1> establishes Tao: an adult male with medium-length tousled dark brown-to-black hair, a dark mustache, a pointed goatee, and round dark-lensed sunglasses. He wears a form-fitting charcoal-gray flexible tactical suit with a high collar and central front zipper, dark crimson rigid armor plating on both shoulders, angular crimson panels on the upper chest, crimson-accented forearm guards, thin red piping along the outer seams of sleeves and legs, articulated dark gray knee pads, a black utility belt with a rectangular metallic buckle, and black lace-up combat boots reaching mid-calf. <Picture 2> establishes Mia: an adult woman with wavy dark hair, wearing a charcoal flexible tactical suit with deep blue armor plating and black boots. <Picture 3> establishes the location: an empty orbital industrial hangar with a broad steel floor, structural ribs along the walls and ceiling, cyan and amber practical lights, and a large window revealing a planet.",
+        "summary": "In an orbital industrial hangar lit by cyan and amber practicals, Tao and Mia exchange a rapid sequence of punches, kicks, blocks, and counters. The camera holds a medium-wide lateral angle, tracking their footwork and strikes across the broad steel floor as structural ribs and a planet-lit window frame the brawl. Both fighters end reset at mid-range, breathing hard, armor glinting under the hangar lights.",
+        "retention_analysis": "<Picture 1> conditions Tao's identity and wardrobe for the entire clip: tousled dark hair, mustache, goatee, round dark sunglasses, charcoal tactical suit with dark crimson shoulder and chest armor, crimson forearm guards, red piping, dark gray knee pads, black utility belt, and black mid-calf combat boots. <Picture 2> conditions Mia's identity and wardrobe for the entire clip: wavy dark hair, charcoal tactical suit with deep blue armor plating, and black boots. <Picture 3> conditions the environment for the entire clip: broad steel floor, structural ribs, cyan and amber practical lighting, and a window showing a planet. The neutral studio backgrounds in the identity references are not the film location; the hangar from <Picture 3> is the sole environment. No tension exists between references—each supplies a distinct, non-overlapping responsibility.",
+        "detailed_description": "0–1s: Medium-wide shot, camera positioned at a lateral angle roughly perpendicular to the fighters, slowly tracking laterally to keep both in frame. Tao <Picture 1> and Mia <Picture 2> stand facing each other on the broad steel floor of the orbital hangar <Picture 3>. Cyan and amber practical lights from structural ribs above cast hard angular shadows across the floor. Tao's crimson shoulder and chest armor catches the cyan light; Mia's deep blue plates reflect the amber glow. Both hold ready stances, fists raised, weight balanced. A large window behind them reveals a planet's curved horizon. Tao steps forward with his lead left foot and throws a straight right punch aimed at Mia's head. 1–2.5s: Mia leans her torso back, letting the punch pass above her. She pivots on her back foot and drives a straight right punch into Tao's exposed ribs. The impact is audible—a dull thud of glove against armor-padded body. 2.5–3.5s: Tao absorbs the body shot, his torso tightening. He grunts and grabs Mia's punching forearm with his left hand, halting any follow-up. His crimson forearm guards press against Mia's blue-armored wrist. 3.5–4.5s: Mia drops her weight and elbows upward into Tao's trapped left arm, breaking his grip with a sharp crack of impact. She creates distance, stepping back half a stride. 4.5–5.5s: Tao uses the momentum of the broken grip to spin, his dark hair whipping, and unleashes a wide roundhouse kick aimed at Mia's shoulder height. His black combat boot arcs through the cyan-lit air. 5.5–6.5s: Mia raises her left forearm and blocks the roundhouse. The impact staggers her—one step back under the force—but she stays on her feet, deep blue armor absorbing the blow. 6.5–7.2s: Tao lands his kicking foot and immediately follows with a lunging front kick, closing the gap again, his crimson knee pad driving forward. 7.2–8s: Mia parries the front kick aside with her left forearm and counters with a short hook punch to Tao's jaw. The punch lands with a sharp slap. Both fighters reset at mid-range, breathing hard, fists raised. Tao's jaw is turned slightly from the hook's force; Mia's blocked left forearm remains elevated. Hangar lights glint off their armor plates as they begin to circle each other again. Camera holds the medium-wide lateral framing throughout, tracking smoothly with their movement.",
+        "overall_soundscape": "Hollow industrial reverb of a large metal hangar. Dull thuds of glove-on-body impacts, sharp cracks of elbow and forearm blocks, the heavy slap of a hook landing on a jaw, the scrape and ring of combat boots on a steel floor, and the rhythmic whoosh of kicks cutting air. Both fighters' labored breathing grows heavier toward the end of the exchange. Faint low hum of hangar environmental systems underneath.",
+        "non_diegetic_music": "None"
+      },
+      "prompt_basis": {
+        "title": "Tao and Mia — sci-fi fight",
+        "brief": "Two people get into a fight.",
+        "duration_s": 8,
+        "width": 1280,
+        "height": 704,
+        "references": [
+          {
+            "picture_index": 1,
+            "asset_id": "tao",
+            "name": "Tao",
+            "image": "shot-v5-scifi/tao-scifi-costume.png",
+            "description": "One adult male figure, full body visible from head to toe, standing front-facing in a relaxed upright pose with arms hanging naturally at his sides. He has medium-length tousled dark brown to black hair, a dark mustache, and a pointed goatee. He wears round dark-lensed sunglasses that obscure his eyes. He is dressed in a form-fitting charcoal-gray flexible tactical suit with a high collar and a central front zipper. The suit features dark crimson rigid armor plating on both shoulders, angular crimson panels on the upper chest, and crimson-accented forearm guards. Thin red piping details run along the outer seams of the sleeves and legs. Articulated dark gray knee pads are visible on the legs. A black utility belt with a rectangular metallic buckle is worn at the waist. He wears black lace-up combat boots reaching mid-calf. The background is a plain, uniform light gray studio backdrop with no environmental details.",
+            "role": "identity",
+            "binding_notes": "One adult man, Tao, with tousled dark hair, round dark glasses, mustache and goatee. Charcoal flexible tactical suit with dark crimson armor and black boots. Identity and wardrobe only; neutral studio background is not the film location."
+          },
+          {
+            "picture_index": 2,
+            "asset_id": "mia",
+            "name": "Mia",
+            "image": "shot-v5-scifi/mia-scifi-costume.png",
+            "description": "One adult woman, Mia, with wavy dark hair, charcoal flexible tactical suit with deep blue armor and black boots. Identity and wardrobe only; neutral studio background is not the film location.",
+            "role": "identity",
+            "binding_notes": "One adult woman, Mia, with wavy dark hair, charcoal flexible tactical suit with deep blue armor and black boots. Identity and wardrobe only; neutral studio background is not the film location."
+          },
+          {
+            "picture_index": 3,
+            "asset_id": "hangar",
+            "name": "Orbital hangar",
+            "image": "shot-v5-scifi/empty-orbital-hangar.png",
+            "description": "Empty orbital industrial hangar with broad steel floor, structural ribs, cyan and amber practical lights, and a window showing a planet. Environment only; no people.",
+            "role": "scene",
+            "binding_notes": "Empty orbital industrial hangar with broad steel floor, structural ribs, cyan and amber practical lights, and a window showing a planet. Environment only; no people."
+          }
+        ],
+        "continuity": {
+          "mode": "off"
+        },
+        "authoring_mode": "action_sequence",
+        "action_plan": {
+          "starting_state": "Tao and Mia stand facing each other in a ready stance on the broad steel floor of the orbital hangar, cyan and amber practical lights casting hard shadows across the structural ribs. Both wear their charcoal tactical suits—Tao's crimson armor catching the light, Mia's deep blue plates equally visible. Neither has struck yet.",
+          "beats": [
+            "Tao: Steps forward with his lead foot and throws a straight right punch aimed at Mia's head.",
+            "Mia: Leans her torso back to let the punch pass above her, then pivots on her back foot and drives a straight right punch into Tao's exposed ribs.",
+            "Tao: Absorbs the body shot, grunts, and grabs Mia's punching forearm with his left hand to halt the follow-up.",
+            "Mia: Drops her weight and elbows upward into Tao's trapped arm, breaking his grip and creating distance.",
+            "Tao: Uses the momentum of the broken grip to spin into a wide roundhouse kick aimed at Mia's shoulder height.",
+            "Mia: Blocks the roundhouse with a raised forearm, stumbles one step back under the impact but stays on her feet.",
+            "Tao: Lands his kicking foot and immediately follows with a lunging front kick, closing the gap again.",
+            "Mia: Parries the front kick aside with her left forearm and counters with a short hook punch to Tao's jaw."
+          ],
+          "ending_state": "Both fighters are reset at mid-range, breathing hard, fists raised—Tao's jaw turned slightly from the hook, Mia's blocked forearm still elevated. The hangar lights glint off their armor as they circle each other again."
+        }
+      },
+      "prompt_editor_dirty": false,
+      "prompt_origin": "llm",
+      "prompt_draft": "{\n  \"subject_definitions\": \"<Picture 1> establishes Tao: an adult male with medium-length tousled dark brown-to-black hair, a dark mustache, a pointed goatee, and round dark-lensed sunglasses. He wears a form-fitting charcoal-gray flexible tactical suit with a high collar and central front zipper, dark crimson rigid armor plating on both shoulders, angular crimson panels on the upper chest, crimson-accented forearm guards, thin red piping along the outer seams of sleeves and legs, articulated dark gray knee pads, a black utility belt with a rectangular metallic buckle, and black lace-up combat boots reaching mid-calf. <Picture 2> establishes Mia: an adult woman with wavy dark hair, wearing a charcoal flexible tactical suit with deep blue armor plating and black boots. <Picture 3> establishes the location: an empty orbital industrial hangar with a broad steel floor, structural ribs along the walls and ceiling, cyan and amber practical lights, and a large window revealing a planet.\",\n  \"summary\": \"In an orbital industrial hangar lit by cyan and amber practicals, Tao and Mia exchange a rapid sequence of punches, kicks, blocks, and counters. The camera holds a medium-wide lateral angle, tracking their footwork and strikes across the broad steel floor as structural ribs and a planet-lit window frame the brawl. Both fighters end reset at mid-range, breathing hard, armor glinting under the hangar lights.\",\n  \"retention_analysis\": \"<Picture 1> conditions Tao's identity and wardrobe for the entire clip: tousled dark hair, mustache, goatee, round dark sunglasses, charcoal tactical suit with dark crimson shoulder and chest armor, crimson forearm guards, red piping, dark gray knee pads, black utility belt, and black mid-calf combat boots. <Picture 2> conditions Mia's identity and wardrobe for the entire clip: wavy dark hair, charcoal tactical suit with deep blue armor plating, and black boots. <Picture 3> conditions the environment for the entire clip: broad steel floor, structural ribs, cyan and amber practical lighting, and a window showing a planet. The neutral studio backgrounds in the identity references are not the film location; the hangar from <Picture 3> is the sole environment. No tension exists between references—each supplies a distinct, non-overlapping responsibility.\",\n  \"detailed_description\": \"0–1s: Medium-wide shot, camera positioned at a lateral angle roughly perpendicular to the fighters, slowly tracking laterally to keep both in frame. Tao <Picture 1> and Mia <Picture 2> stand facing each other on the broad steel floor of the orbital hangar <Picture 3>. Cyan and amber practical lights from structural ribs above cast hard angular shadows across the floor. Tao's crimson shoulder and chest armor catches the cyan light; Mia's deep blue plates reflect the amber glow. Both hold ready stances, fists raised, weight balanced. A large window behind them reveals a planet's curved horizon. Tao steps forward with his lead left foot and throws a straight right punch aimed at Mia's head. 1–2.5s: Mia leans her torso back, letting the punch pass above her. She pivots on her back foot and drives a straight right punch into Tao's exposed ribs. The impact is audible—a dull thud of glove against armor-padded body. 2.5–3.5s: Tao absorbs the body shot, his torso tightening. He grunts and grabs Mia's punching forearm with his left hand, halting any follow-up. His crimson forearm guards press against Mia's blue-armored wrist. 3.5–4.5s: Mia drops her weight and elbows upward into Tao's trapped left arm, breaking his grip with a sharp crack of impact. She creates distance, stepping back half a stride. 4.5–5.5s: Tao uses the momentum of the broken grip to spin, his dark hair whipping, and unleashes a wide roundhouse kick aimed at Mia's shoulder height. His black combat boot arcs through the cyan-lit air. 5.5–6.5s: Mia raises her left forearm and blocks the roundhouse. The impact staggers her—one step back under the force—but she stays on her feet, deep blue armor absorbing the blow. 6.5–7.2s: Tao lands his kicking foot and immediately follows with a lunging front kick, closing the gap again, his crimson knee pad driving forward. 7.2–8s: Mia parries the front kick aside with her left forearm and counters with a short hook punch to Tao's jaw. The punch lands with a sharp slap. Both fighters reset at mid-range, breathing hard, fists raised. Tao's jaw is turned slightly from the hook's force; Mia's blocked left forearm remains elevated. Hangar lights glint off their armor plates as they begin to circle each other again. Camera holds the medium-wide lateral framing throughout, tracking smoothly with their movement.\",\n  \"overall_soundscape\": \"Hollow industrial reverb of a large metal hangar. Dull thuds of glove-on-body impacts, sharp cracks of elbow and forearm blocks, the heavy slap of a hook landing on a jaw, the scrape and ring of combat boots on a steel floor, and the rhythmic whoosh of kicks cutting air. Both fighters' labored breathing grows heavier toward the end of the exchange. Faint low hum of hangar environmental systems underneath.\",\n  \"non_diegetic_music\": \"None\"\n}"
+    }
+  ],
+  "active_shot_id": "tao-mia-scifi",
+  "llm_config": {
+    "base_url": "http://127.0.0.1:8081/v1",
+    "text_model": "qwen4-35b-a3b-q4",
+    "vision_model": "qwen4-35b-a3b-q4",
+    "api_key_env": "",
+    "timeout_s": 600,
+    "unload_before_generation": false
+  }
+}

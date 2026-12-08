@@ -1,0 +1,10 @@
+{
+  "python_ast": true,
+  "nodes": 32,
+  "references": 3,
+  "prompt_ready": true,
+  "action_mode": "action_sequence",
+  "sampling_frames": 192,
+  "private_voice_or_weights_included": false,
+  "cuda_rerun_of_packaged_plugin": false
+}
